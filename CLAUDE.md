@@ -11,7 +11,7 @@
 ## 接手順序(必讀文件)
 
 1. `README.md` — 專案現況與 Roadmap(階段進度以這裡為準)
-2. `docs/REQUIREMENTS.md` — 已定案決策 D1–D13 與決策日誌
+2. `docs/REQUIREMENTS.md` — 已定案決策 D1–D14 與決策日誌
 3. `docs/CONCEPT.md` — 三層地圖結構、資料模型、神明名稱政策(D9)
 4. `docs/DATA_SOURCES.md` — 資料來源、匯入管線、資料品質備註
 5. `docs/ROADMAP.md` — 階段歸檔與擴充評估候選(E1–E6)
@@ -55,8 +55,10 @@
   待查;田中參天宮(無座標)待查;協天廟戰後四鸞堂俟有出處再收;新莊地藏庵
   維持無邊結論(厲祀起家)。
 - 擴充候選:見 docs/ROADMAP.md(E1–E6:儒釋道系統、泉漳潮原鄉、藏傳、日治遺留、
-  原民聖地、其他民俗)。立項前須於 REQUIREMENTS 立決策(D12 起);
-  原民聖地類未獲社群同意一律不收。
+  原民聖地、其他民俗)。範疇總綱=D14(2026-11-30:現行五大類核心＋歷史遺構
+  歷史層;西拉雅祀壺俟社群同意;新興宗教/世界宗教暫不收);新維度/新節點類型
+  資料模型另立 D15;原民聖地類未獲社群同意一律不收。
+  E 系列開發安排見 ROADMAP「四、E 系列開發安排」。
 - UI 驗證工具:headless Chrome via Selenium(腳本 `data/raw/browser-smoke.py` 與
   `data/raw/journey-e2e.py`,gitignored,以 PMS 專案 `.blackvenv` 執行)。
 - repo 曾多次改名(現為 `Galen-Chu/TAIWAN-Pilgrimage`),本地 remote 已同步,勿改回舊 URL。
