@@ -15,6 +15,8 @@ const path = require('path');
 const STRICT = process.argv.includes('--strict');
 const TIMEOUT_MS = 15000;
 const CONCURRENCY = 5;
+const DELAY_MS = 1000; // 每次請求後的禮貌間隔(2026-11-30:無間隔時 Wikipedia 對併發節奏回 429)
+const RETRY_AFTER_429_MS = 6000;
 
 const dataDir = path.join(__dirname, '..', 'data');
 
@@ -52,7 +54,7 @@ lineages.forEach(l => {
 
 const DECODERS = ['utf-8', 'big5', 'utf-16le'];
 
-async function checkUrl(url, keywords) {
+async function checkUrl(url, keywords, allowRetry = true) {
   const started = Date.now();
   try {
     const res = await fetch(url, {
@@ -64,6 +66,12 @@ async function checkUrl(url, keywords) {
         'Accept-Language': 'zh-TW,zh;q=0.9'
       }
     });
+
+    if (res.status === 429 && allowRetry) {
+      // 防爬限流(2026-11-30:Wikipedia 對腳本節奏常回 429):退避後單次重試
+      await new Promise(resolve => setTimeout(resolve, RETRY_AFTER_429_MS));
+      return checkUrl(url, keywords, false);
+    }
 
     const result = {
       status: res.status,
@@ -138,8 +146,10 @@ function classify(url, refs, r) {
       const url = urls[cursor++];
       const refs = byUrl.get(url);
       const r = await checkUrl(url, [...new Set(refs.flatMap(x => x.candidates))]);
-      results.push({ url, refs, r, verdict: classify(url, refs, r) });
-      const level = verdict_emoji(results[results.length - 1].verdict.level);
+      const item = { url, refs, r, verdict: classify(url, refs, r) };
+      results.push(item);
+      await new Promise(resolve => setTimeout(resolve, DELAY_MS));
+      const level = verdict_emoji(item.verdict.level);
       process.stdout.write(`[${String(results.length).padStart(2)}/${urls.length}] ${level} ${url}\n`);
     }
   }
