@@ -10,7 +10,7 @@ const dataDir = path.join(__dirname, '..', 'data');
 
 function loadGlobal(filePath, varNames) {
   const src = fs.readFileSync(filePath, 'utf8');
-  if (src.includes('�')) {
+  if (src.includes('\uFFFD')) {
     console.error(`[error] ${filePath} 含損壞字元(U+FFFD),請修復後再驗證`);
     process.exit(1);
   }
