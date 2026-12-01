@@ -2282,5 +2282,42 @@ const temples = [
     lodging: null,
     landingType: "開基廟",
     landingNote: "全台五年千歲開基祖廟(陳姓先民 1625 渡台結村起家)"
+  },
+  {
+    id: 128,
+    nameZh: "溪頭龍山廟",
+    nameEn: "Xitou Longshan Temple",
+    mainDeity: "慚愧祖師",
+    addressZh: "南投縣鹿谷鄉內湖村興產路22-14號",
+    addressEn: "No. 22-14, Xingchan Rd., Neihu Village, Lugu Township, Nantou County",
+    phone: "+886-49-261-2116",
+    website: null,
+    lat: 23.679544,
+    lng: 120.793419,
+    region: "Central",
+    foundedYear: null,
+    history: "主祀慚愧祖師(又稱大惠普濟禪師);沿革載清朝康熙年間先民陳春渡海來台攜帶慚愧祖師神像,源出廣東梅縣陰那山(靈光寺);內政部知識網載陰那山又作陰林山/蔭林山(口傳變音);潘了拳為唐代高僧,福建汀州人得道於廣東陰那山;南投鹿谷/中寮/魚池為信仰核心區;建廟年代無載(year 留空)",
+    originGroup: "客家",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "康熙年間陳春攜慚愧祖師渡台(廣東客家源流)"
+  },
+  {
+    id: 129,
+    nameZh: "台中文昌公廟",
+    nameEn: "Taichung Wenchang Temple",
+    mainDeity: "文昌帝君",
+    addressZh: "台中市南屯區文昌街100號",
+    addressEn: "No. 100, Wenchang St., Nantun Dist., Taichung City",
+    phone: null,
+    website: "https://www.wcgt.org",
+    lat: 24.13803,
+    lng: 120.63862,
+    region: "Central",
+    foundedYear: 1797,
+    history: "又稱犁頭店文昌祠;嘉慶2年(1797)歲貢曾玉音發起倡建,簡姓族人(簡會益/簡貴信)捐獻基地;與西螺街外文昌祠同為彰化縣內最早文昌帝君祠,視為台中地區文化發祥地與台中市最早私塾;主祀五文昌;日治改制學校,民國60年代現址重建;2010 年公告歷史建築;官祀文教型(1801 年文昌廟入官祀,1856 晉升中祀)",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "台中最古文昌祠(1797,曾玉音倡建)"
   }
 ];
