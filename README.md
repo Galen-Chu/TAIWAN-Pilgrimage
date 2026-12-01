@@ -69,7 +69,7 @@ pilgrim-map/
 │   ├── routing.js          # 路線規劃
 │   └── i18n.js             # 介面文字（D6：中文為主）
 ├── data/
-│   ├── temples.js          # 精選廟宇節點（策展層，103 筆）
+│   ├── temples.js          # 精選廟宇節點（策展層，104 筆）
 │   ├── lineage.js          # 源流連結資料（二十四個信仰網絡，81 筆）
 │   ├── deities.js          # 神明名稱註冊表（原名保留 + 系統歸類）
 │   └── moi-temples.js      # 全量廟宇底層（12,432 筆，generated；2026-11-30 季更）
@@ -130,6 +130,7 @@ pilgrim-map/
 | v6.1（E2 原鄉試作） | D16 originGroup 模型定案＋首批 12 節點標籤（泉州 4/漳州 3/潮州 3/客家 2，皆具名出處可考） | ✅ 完成（2026-12-01；詳 [docs/ROADMAP.md](docs/ROADMAP.md)「E 系列開發安排」） |
 | v6.2（E2 擴充＋修復） | originGroup 擴充至 29 節點；修復 v0.x 重複條目（保安宮/學甲慈濟宮併入策展版）；興元宮/左鎮三官大帝廟節點（源流邊俟對端座標） | ✅ 完成（2026-12-01；詳 [docs/ROADMAP.md](docs/ROADMAP.md)「E 系列開發安排」） |
 | v6.3（篩選 UI＋李府千歲） | **依原鄉族群篩選上線**（29 節點直接實作，D16 門檻為建議值）；李府千歲系統（柳營→蘇厝真護宮王船留祀）；O1 moi diff 工具＋健檢自述 UA | ✅ 完成（2026-12-01；詳 [docs/ROADMAP.md](docs/ROADMAP.md)「E 系列開發安排」） |
+| v6.4（E2E 回歸＋慶安宮＋釋教組合神） | origin filter E2E 18 斷言全過（Selenium headless）；西港慶安宮節點（1712，臺灣第一香；蘇厝香線兩說並存不畫邊）；三寶佛/西方三聖入註冊表（組合神名） | ✅ 完成（2026-12-01；詳 [docs/ROADMAP.md](docs/ROADMAP.md)「E 系列開發安排」） |
 | v6.x 起（E 系列） | 擴充續輪策展、獨立歷史層圖層（遺構 ≥10 筆時）；E2 續充/E3/E5–E6 詳安排 | 📋 開發安排已定（[docs/ROADMAP.md](docs/ROADMAP.md)「E 系列開發安排」） |
 
 ## 資料來源
