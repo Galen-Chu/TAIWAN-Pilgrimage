@@ -524,6 +524,7 @@ const temples = [
     region: "Central",
     foundedYear: 1786,
     history: "台灣現存最完整清代建築格局的寺廟之一(國定古蹟);乾隆51年遷建今址,創建年代更早",
+    originGroup: "泉州",
     lodging: null,
     landingType: null,
     landingNote: null
@@ -791,6 +792,7 @@ const temples = [
     region: "South",
     foundedYear: 1879,
     history: "齋教先天派;光緒5年(1879)黃昌泰、葉昌貞、古昌端等集資三百銀元購屋創建,為報恩堂分堂;捐款者多為美濃六堆客家人,有「客家人廟」之稱;直轄市定古蹟",
+    originGroup: "客家",
     lodging: null,
     landingType: null,
     landingNote: null
@@ -1771,6 +1773,7 @@ const temples = [
     region: "Central",
     foundedYear: null,
     history: "荷婆崙三山國王廟,自稱「三山國王開台祖廟」,台灣三山國王信仰重鎮,四鄉鎮72庄頭信仰中心;維基載「早期史料記載遺闕」,傳說萬曆14年(1586)馬義雄、周榆森自潮州府揭陽縣攜河婆墟霖田祖廟三山國王香火來荷婆崙建廟,惟「學術界從粵籍客家人進入的時間,研判萬曆年間當無建廟之可能」(兩說並存,待文獻補強);道光6年(1826)閩客械鬥後神像分奉三地形成大王角/二王角/三王角;道光28年(1848)廣東移民贈匾;1995 年重建竣工;分靈廟遍布全省(埔心霖鳳宮/霖興宮/巫厝肇霖宮等)",
+    originGroup: "潮州",
     lodging: null,
     landingType: null,
     landingNote: null
