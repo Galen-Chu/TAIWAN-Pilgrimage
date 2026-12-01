@@ -1686,5 +1686,23 @@ const temples = [
     lodging: null,
     landingType: "開基廟",
     landingNote: "鄭氏時期先民自福建原鄉奉請三太子渡台起家(內政部明載)"
+  },
+  {
+    id: 95,
+    nameZh: "南勢街西羅殿",
+    nameEn: "Nanshi Street Xiluo Temple",
+    mainDeity: "廣澤尊王",
+    addressZh: "台南市中西區和平街90號",
+    addressEn: "No. 90, Heping St., West Central Dist., Tainan City",
+    phone: "+886-6-228-5354",
+    website: "https://xiluo.org.tw",
+    lat: 22.996958,
+    lng: 120.195963,
+    region: "South",
+    foundedYear: 1718,
+    history: "台灣廣澤尊王信仰祖廟與進香中心(官網載「為廣澤尊王分靈最多的廟宇」);清康熙57年(1718)泉州府晉江縣石獅前坑村郭姓六房宗族「奉祀他們的祖佛郭聖王自福建省泉州遷渡來臺」,於南河港畔南勢街落腳建聖王公館;乾隆56年(1791)原址建廟,昔稱鳳山寺(沿用泉州南安詩山鳳山寺祖廟之名),大正5年(1916)改名西羅殿;每年二月/八月聖誕全省進香絡繹不絕",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "郭姓六房宗族祖佛郭聖王渡台落腳處(1718),台灣廣澤尊王祖廟與進香中心"
   }
 ];
