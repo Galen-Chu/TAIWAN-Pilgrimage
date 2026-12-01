@@ -2081,5 +2081,41 @@ const temples = [
     lodging: null,
     landingType: "歷史遺構",
     landingNote: "原台中神社(1912/1940),現址孔子廟與忠烈祠"
+  },
+  {
+    id: 117,
+    nameZh: "竹溪寺",
+    nameEn: "Zhuxi Temple",
+    mainDeity: "釋迦牟尼佛",
+    addressZh: "台南市南區體育路87號",
+    addressEn: "No. 87, Tiyu Rd., South Dist., Tainan City",
+    phone: "+886-6-215-4957",
+    website: null,
+    lat: 22.976402,
+    lng: 120.20725,
+    region: "South",
+    foundedYear: null,
+    history: "台南四大古剎之一(開元/彌陀/法華/竹溪),府城七寺八廟與十二勝景「竹溪煙雨」所在;屬禪門臨濟宗;創建年代三說並存——明永曆18-19年(1664-65)「小西天寺」(採盧嘉興以沈光文詩推論之說,稱台灣最早佛寺)、康熙23年(1684)蔣毓英建、康熙32年(1692);1927年改建中西合璧式,1973-83年重建,2017年再度重建、2024年11月落成;「了然世界」匾(台南三大名匾)2009年列一般古物;維基條目缺座標,座標取自廟宇資料庫(萬神錄)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
+  },
+  {
+    id: 118,
+    nameZh: "台南法華寺",
+    nameEn: "Tainan Fahua Temple",
+    mainDeity: "釋迦牟尼佛",
+    addressZh: "台南市中西區法華街100號",
+    addressEn: "No. 100, Fahua St., West Central Dist., Tainan City",
+    phone: null,
+    website: null,
+    lat: 22.984046,
+    lng: 120.20964,
+    region: "South",
+    foundedYear: 1684,
+    history: "台南四大古剎與府城七寺八廟之一;前身為明鄭隨鄭經來臺逸士李茂春住所,栽梅種竹修行念佛人稱李菩薩,陳永華題名贈「夢蝶園碑」;永曆29年(1675)李茂春去世後僧友改故居為「準提庵」供準提菩薩;康熙23年(1684)臺灣知府蔣毓英集資建佛寺、改寺名法華寺供如來佛;大正3年(1914)基隆月眉山靈泉禪寺開山善慧上人任住持;二戰殿宇多半焚燬,民國48年(1959)善昌法師重修完工;1985年列三級古蹟(現直轄市定古蹟)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
