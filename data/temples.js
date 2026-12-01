@@ -1596,5 +1596,41 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 90,
+    nameZh: "三重先嗇宮",
+    nameEn: "Sanchong Xianse Temple",
+    mainDeity: "神農大帝",
+    addressZh: "新北市三重區五谷王北街77號",
+    addressEn: "No. 77, Wuguwang North St., Sanchong Dist., New Taipei City",
+    phone: null,
+    website: null,
+    lat: 25.05012,
+    lng: 121.47591,
+    region: "North",
+    foundedYear: 1755,
+    history: "又名五穀先帝廟/五谷王廟,三重區最古老廟宇與信仰中心;乾隆10年(1745)泉州李姓先民開闢二重埔,維基載先民從福建恭請神農大帝神像奉祀(官方頁未載恭請事,依維基);乾隆20年(1755)建廟於三崁店,屢遭水患;道光30年(1850)林茂盛倡議重建為前後殿並遷建現址;日治改名先嗇宮;1998 年公告市定古蹟,以對場作建築聞名",
+    lodging: null,
+    landingType: null,
+    landingNote: null
+  },
+  {
+    id: 91,
+    nameZh: "公館五穀宮",
+    nameEn: "Gongguan Wugu Temple",
+    mainDeity: "神農大帝",
+    addressZh: "苗栗縣公館鄉宮前路68號",
+    addressEn: "No. 68, Gongqian Rd., Gongguan Township, Miaoli County",
+    phone: null,
+    website: null,
+    lat: 24.502289,
+    lng: 120.826672,
+    region: "Central",
+    foundedYear: null,
+    history: "苗栗客家農業信仰中心;前身為嘉慶15年(1810)所建伯公(土地公)壇,嘉慶25年(1820)吳汝宗攜「五穀神農皇帝」神牌與伯公共祀;道光30年(1850)鄉紳張進生募款重修,三年後落成定名「公館五穀宮」(資訊框誤作1830,依正文1850);舊廟1997 年經評定為三級古蹟,2000 年廟方未經核准拆除改建(爭議事件留紀);唐山香火來源無具名祖廟記載",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
