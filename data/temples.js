@@ -1955,5 +1955,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 110,
+    nameZh: "台南鄭氏家廟",
+    nameEn: "Tainan Zheng Family Shrine",
+    mainDeity: "延平郡王",
+    addressZh: "台南市中西區忠義路二段36號",
+    addressEn: "No. 36, Sec. 2, Zhongyi Rd., West Central Dist., Tainan City",
+    phone: null,
+    website: null,
+    lat: 22.9926,
+    lng: 120.20302,
+    region: "South",
+    foundedYear: 1663,
+    history: "又稱鄭成功祖廟;內政部宗教文化地圖逐字:「據傳是由鄭經創建於明永曆17年(1663年),以奉祀延平郡王鄭成功(1624-1662)、鄭成功夫人董氏以及唐宋歷代鄭氏祖先神位,在清國統治臺灣之後成為鄭姓宗親之家廟」;「後來被清朝官府占用,直到乾隆23年(1758年),由當時任官的宗親集資贖回重修,改稱鄭氏大宗祠」;直轄市定古蹟(1985-11-19 公告);與開山路延平郡王祠(清初官祀)分屬宗族家廟與官祀兩系",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
