@@ -246,50 +246,13 @@ const temples = [
     region: "South",
     foundedYear: 1662,
     history: "官網沿革稱明崇禎年間泉邑啟建王醮,晉江縣富美宮李、池、吳三尊千歲隨王船東巡,航靠蔴荳港(水堀頭),先民築茅奉祀;永曆16年(1662)改建磚造神殿;後增祀成五府",
+    originGroup: "泉州",
     lodging: {
       nameZh: "麻豆代天府香客大樓",
       noteZh: null
     },
     landingType: "歷史登陸點",
     landingNote: "五府千歲香火隨王船登陸蔴荳港之說(富美宮三王渡台,相傳性質)"
-  },
-  {
-    id: 13,
-    nameZh: "大龍峒保安宮",
-    mainDeity: "保生大帝",
-    addressZh: "台北市大同區哈密街61號",
-    phone: "+886-2-2595-1676",
-    website: "http://www.baoan.org.tw",
-    lat: 25.07353,
-    lng: 121.515297,
-    region: "North",
-    foundedYear: 1755,
-    history: "台北國定古蹟,保生大帝廟",
-    lodging: {
-      nameZh: "保安宮香客大樓",
-      noteZh: null
-    },
-    landingType: null,
-    landingNote: null
-  },
-  {
-    id: 14,
-    nameZh: "學甲慈濟宮",
-    mainDeity: "保生大帝",
-    addressZh: "台南市學甲區濟生路115號",
-    phone: "+886-6-783-3111",
-    website: "http://www.sjciji.org.tw",
-    lat: 23.23377,
-    lng: 120.180496,
-    region: "South",
-    foundedYear: null,
-    history: "學甲保生大帝祖廟",
-    lodging: {
-      nameZh: "慈濟宮香客大樓",
-      noteZh: null
-    },
-    landingType: null,
-    landingNote: null
   },
   {
     id: 15,
@@ -510,6 +473,7 @@ const temples = [
     region: "South",
     foundedYear: null,
     history: "相傳明永曆年間鄭氏部將自泉州塗門關帝廟奉請神像建廟,台灣最早關帝廟之一,俗稱小關帝廟",
+    originGroup: "泉州",
     lodging: null,
     landingType: "開基廟",
     landingNote: "相傳1669年(明永曆23年)建,與祀典武廟並為台南關帝信仰雙璧(兩廟香源各自獨立,年代待考)"
@@ -648,6 +612,7 @@ const temples = [
     region: "Central",
     foundedYear: 1805,
     history: "嘉慶8年(1803)先民何聲良自泉州府同安縣祖廟恭請玉皇上帝香火來台,嘉慶10年(1805)大肚中堡五十三庄共建廟",
+    originGroup: "泉州",
     lodging: null,
     landingType: "開基廟",
     landingNote: "中部最老天公廟;與台南天壇、彰化元清觀、新竹天公壇並稱(「四大天公廟」/天公廟「三間半」之說不一)"
@@ -666,6 +631,7 @@ const temples = [
     region: "Central",
     foundedYear: 1763,
     history: "乾隆28年(1763)溫陵(泉州晉江)移民集資共建,俗稱天公壇;國定古蹟",
+    originGroup: "泉州",
     lodging: null,
     landingType: "開基廟",
     landingNote: "台灣主祀玉皇大帝的最古老廟宇之一(1763,國定古蹟)"
@@ -720,6 +686,7 @@ const temples = [
     region: "Central",
     foundedYear: 1815,
     history: "創建年代經考證當在乾隆45年(1780)後至嘉慶8年(1803)前(張志相2015;康熙2年建僅傳說);乾隆49年(1784)鹿港與泉州蚶江對渡後漢人入居請來地藏王菩薩;嘉慶20年(1815)八郊以重修天后宮餘資重建;宗教文化地圖另載乾隆22年(1757)自「四川天竺尊巖」恭請金身之說,時序與考證不合且未獲文資普查採納;廟存光緒4年「天竺尊嚴」匾、咸豐甲寅石爐(泉州石獅鋪錦黃姓移民所贈)",
+    originGroup: "泉州",
     lodging: null,
     landingType: null,
     landingNote: null
@@ -1078,6 +1045,7 @@ const temples = [
     region: "North",
     foundedYear: 1787,
     history: "乾隆52年(1787)安溪移民建(1790落成),清水祖師自福建安溪清水本巖分靈;直轄市定古蹟;「臺北三大廟門」與北部三大祖師廟之一;落鼻傳說由本廟開始,與淡水清水巖輪祀蓬萊老祖(單月艋舺、雙月淡水)",
+    originGroup: "泉州",
     lodging: null,
     landingType: null,
     landingNote: null
@@ -1110,6 +1078,7 @@ const temples = [
     region: "North",
     foundedYear: 1769,
     history: "安溪移民興建(1767動工、1769落成),祖師自安溪清水巖迎來;1947年起李梅樹主持第三次重建至1983年,融合傳統匠藝與現代;直轄市定古蹟;不參與艋舺/淡水的老祖輪祀",
+    originGroup: "泉州",
     lodging: null,
     landingType: null,
     landingNote: null
@@ -1128,6 +1097,7 @@ const temples = [
     region: "South",
     foundedYear: null,
     history: "明鄭時期創建,相傳為全台最早主奉清水祖師之廟(確切年份各源不一:1661/1662/1665);祖師隨鄭軍泉州安溪軍民自安溪清水巖迎來(官網另記神尊出自安溪清水巖鬼湖洞);例祭正月初六,傳承踏火科儀",
+    originGroup: "泉州",
     lodging: null,
     landingType: "開基廟",
     landingNote: "全台開基清水祖師廟(明鄭時期;與主祀觀音之鹿港/艋舺/鳳山龍山寺不同)"
@@ -1144,6 +1114,7 @@ const temples = [
     region: "North",
     foundedYear: 1957,
     history: "友蚋礦業聚落安溪移民後裔集資建廟(1957興建、1962成廟、1987重建);主祀清水祖師(烏面/落鼻祖師),分靈途徑未載(待查);文化記憶庫載泰安路舊址,今登記於華新一路",
+    originGroup: "泉州",
     lodging: null,
     landingType: null,
     landingNote: null
@@ -1162,6 +1133,7 @@ const temples = [
     region: "Central",
     foundedYear: null,
     history: "官網聖蹟源流稱明永曆11年(1657)福建漳浦移民攜玄天上帝香火(神符)渡臺(引1934年日方出版品);道光26年(1846)赴武當山祖廟割香並設「武當英靈」石爐;1965年代天巡狩後分靈大盛,官方統計分靈廟達3,696座(2024);「受天宮玄天上帝香期」登錄為南投縣民俗",
+    originGroup: "漳州",
     lodging: null,
     landingType: "祖廟",
     landingNote: "台灣玄天上帝信仰進香中心(香期網絡涵蓋全台,並非最早玄天上帝廟,卻具影響全台之實力——溫宗翰2015)"
@@ -1248,6 +1220,7 @@ const temples = [
     region: "Central",
     foundedYear: 1877,
     history: "蕭府王爺為西漢太子太傅蕭望之(非瘟神),人稱「阿爺公」,信仰源自泉州富美宮;台灣王爺廟冠「富美」之名者多屬此系;光緒3年(1877)建於北斗街北門境,光緒7年(1881)遷建現址;彰化縣歷史建築,2018年修復入火安座",
+    originGroup: "泉州",
     lodging: null,
     landingType: "分香子廟",
     landingNote: "富美宮系在台代表廟之一(彰化縣歷史建築)"
@@ -1266,6 +1239,7 @@ const temples = [
     region: "Central",
     foundedYear: 1736,
     history: "主祀朱、李、池三府王爺(朱王領銜),為全台朱李池三府開基祖廟;相傳明鄭天啟年間呂姓商人偕張、陳兩姓自漳州府漳浦縣京仔社恭請三府王爺渡台,於龍井麗水登陸(另說康熙40年漳州拓墾移民恭請隨船);乾隆元年(1736)建廟,大肚下堡二十庄聯庄信仰中心;1990年重建安座時各地分靈王爺返宮",
+    originGroup: "漳州",
     lodging: null,
     landingType: "祖廟",
     landingNote: "全台朱李池三府王爺開基祖廟(1736);台中大肚溪口水裡港舊港聚落的信仰中心"
@@ -1282,6 +1256,7 @@ const temples = [
     region: "Central",
     foundedYear: null,
     history: "鄉公所觀光導覽載其王船傳說:清領初年海中大帆船懸「奉玉旨敕令代天巡狩泉郡富美宮蕭府代巡」大旗靠岸,原祀保生大帝讓位,蕭太傅自泉州富美宮奉旨鎮守公代寮(光大寮舊稱);蕭太傅代天巡狩臺島,有北巡、南巡之說;雲林麥寮/北港一帶蕭府太傅信仰中心,廟方輯有《蕭太傅傳奇》",
+    originGroup: "泉州",
     lodging: null,
     landingType: null,
     landingNote: null
@@ -1298,6 +1273,7 @@ const temples = [
     region: "Central",
     foundedYear: 1988,
     history: "先民自泉州富美宮恭請蕭府王爺香火渡台,配祀夫人媽(蕭府王爺妻妾,梧棲供奉一位);1982年動工、歷時七年,1988年入火安座",
+    originGroup: "泉州",
     lodging: null,
     landingType: null,
     landingNote: null
@@ -1314,6 +1290,7 @@ const temples = [
     region: "Central",
     foundedYear: null,
     history: "又稱白沙坑富美宮;乾隆年間先民自福建祖宮富美宮祈求分靈,迎神像隨船渡台;現廟建於民國76年(1987),為白沙坑當地信仰中心,保有「北巡參香」儀式",
+    originGroup: "泉州",
     lodging: null,
     landingType: null,
     landingNote: null
@@ -1330,6 +1307,7 @@ const temples = [
     region: "Central",
     foundedYear: 1787,
     history: "神像相傳康熙51年(1712)泉州移民恭迎至鹿港溪畔,乾隆52年(1787)竹管廟草創;此吳府系統異於南鯤鯓三王吳孝寬(五部鬚、專精醫科),廟方自稱吳府千歲爺開基祖廟;元宵花燈展知名",
+    originGroup: "泉州",
     lodging: null,
     landingType: null,
     landingNote: null
@@ -1362,6 +1340,7 @@ const temples = [
     region: "North",
     foundedYear: 1885,
     history: "俗稱土城祖師廟/頂埔祖師廟;光緒11年(1885)廖玉山等七人發起醵金建岩,定名永福岩;香火相傳自福建安溪清水巖迎請(安溪移民守護神);1947年增建前殿兩廊",
+    originGroup: "泉州",
     lodging: null,
     landingType: null,
     landingNote: null
@@ -1397,7 +1376,10 @@ const temples = [
     foundedYear: 1701,
     history: "主祀「開基保生二大帝」;明鄭時期白礁鄉民李勝攜神像隨鄭成功部將陳一桂渡台,於學甲將軍溪頭前寮上岸,康熙40年(1701)趙姓捐地建廟;每年農曆3月11日上白礁謁祖遙祭白礁祖廟,2008 年登錄民俗、2022 年文化部登錄國家重要民俗「學甲上白礁暨刈香」",
     originGroup: "泉州",
-    lodging: null,
+    lodging: {
+      nameZh: "慈濟宮香客大樓",
+      noteZh: null
+    },
     landingType: "開基廟",
     landingNote: "開基保生二大帝落地點(白礁祖廟神像渡台建廟)"
   },
@@ -1416,7 +1398,10 @@ const temples = [
     foundedYear: 1742,
     history: "乾隆7年(1742)同安移民自白礁慈濟宮乞靈分火草創(相傳乾隆21年1756恭迎神像);廟名寓「保佑同安人」之意;嘉慶10年(1805)重建、道光10年(1830)完工;與艋舺龍山寺、清水巖並稱「台北三大廟門」,國定古蹟",
     originGroup: "泉州",
-    lodging: null,
+    lodging: {
+      nameZh: "保安宮香客大樓",
+      noteZh: null
+    },
     landingType: "分香子廟",
     landingNote: "白礁慈濟宮分靈(同安移民守護神)"
   },
@@ -1843,5 +1828,41 @@ const temples = [
     lodging: null,
     landingType: "歷史遺構",
     landingNote: "臨濟宗妙心寺派在台根本道場(1900),大雄寶殿與山門為市定古蹟"
+  },
+  {
+    id: 103,
+    nameZh: "中壢興元宮",
+    nameEn: "Zhongli Xingyuan Temple",
+    mainDeity: "三官大帝",
+    addressZh: "桃園市中壢區龍岡路三段37巷92弄102之1號",
+    addressEn: "No. 102-1, Ln. 92, Sec. 3, Longgang Rd., Zhongli Dist., Taoyuan City",
+    phone: null,
+    website: null,
+    lat: 24.939367,
+    lng: 121.232903,
+    region: "North",
+    foundedYear: null,
+    history: "主祀三官大帝;廟方沿革逐字:民前十年(1902)本地望族朱傳明公率地方仕紳「往平鎮社子元和宮恭迎聖火,供民膜拜」,三官大帝由爐主迎回輪供;民國79年(1990)動工建廟,89年(2000)慶成建醮;分香源頭平鎮元和宮(東社里,原奉三官大帝百餘載、1914 年議決分爐)座標俟查,源流邊待補",
+    lodging: null,
+    landingType: null,
+    landingNote: null
+  },
+  {
+    id: 104,
+    nameZh: "左鎮三官大帝廟",
+    nameEn: "Zuozhen Sanguan Temple",
+    mainDeity: "三官大帝",
+    addressZh: "台南市左鎮區睦光里58之2號",
+    addressEn: "No. 58-2, Muguang Village, Zuozhen Dist., Tainan City",
+    phone: "+886-6-573-1272",
+    website: null,
+    lat: 23.05187,
+    lng: 120.419502,
+    region: "South",
+    foundedYear: null,
+    history: "主祀三官大帝;廟方沿革逐字:「本廟於清朝乾隆間由鄉民林段興蔡館提議至台南三官大帝廟乞香火回來參拜」,其間歷經四次變動遷至現址;現址民國77年(1988)動土、89年(2000)安座、93年(2004)完工;分香源頭台南三官大帝廟(南區新興路234號,前身明末清初三界壇、《臺南州祠廟名鑑》載嘉慶三年1798,一說明末清初)座標俟查,源流邊待補",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
