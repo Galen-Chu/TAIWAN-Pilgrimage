@@ -2244,5 +2244,43 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 126,
+    nameZh: "臺南元和宮白龍庵",
+    nameEn: "Tainan Yuanhe Gong Bailong An",
+    mainDeity: "五福大帝",
+    addressZh: "台南市北區北華街311號",
+    addressEn: "No. 311, Beihua St., North Dist., Tainan City",
+    phone: null,
+    website: null,
+    lat: 23.001263,
+    lng: 120.203658,
+    region: "South",
+    foundedYear: null,
+    history: "全稱臺南大銃街元和宮全臺白龍庵;維基逐字:「白龍庵之由來則是因為總鎮標署的福州籍官兵因思鄉與水土不符等原因,而迎奉福州白龍庵五福王爺軟身神像來臺,於總鎮標署衙門內建白龍庵」;1898 年總鎮標署改建日本陸軍經理部廳舍,白龍庵被拆毀,「部分文物與神像被安置到元和宮內」,宮名後加白龍庵;什家將(家將團)起源廟——「白龍庵如意增壽堂什家將為臺灣最早的家將團,其陣法曾流傳至屏東縣東港開基共善堂與嘉義市如意振裕堂」;建庵年代無載(樹谷文獻稱同治元年1862一說,year 留空)",
+    originGroup: "福州",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "五福大帝官建開基(福州官兵迎奉,日治拆毀併元和宮)"
+  },
+  {
+    id: 127,
+    nameZh: "馬鳴山鎮安宮",
+    nameEn: "Mamingshan Zhen'an Temple",
+    mainDeity: "五年千歲",
+    addressZh: "雲林縣褒忠鄉馬鳴村鎮安路31號",
+    addressEn: "No. 31, Zhen'an Rd., Maming Village, Baozhong Township, Yunlin County",
+    phone: null,
+    website: null,
+    lat: 23.69982,
+    lng: 120.278702,
+    region: "Central",
+    foundedYear: null,
+    history: "全台五年千歲開基祖廟/源頭總本山;沿革逐字:「始於三百餘年前明代天啟六年(西元一六二五年)由陳姓始祖「帝老」率偕鄉族數戶自大陸閩省泉州府城渡台謀生擇居結成村落」;千歲依十二地支排列十二位輪值,五年一醮故稱;虎馬狗年大科,「馬鳴山五年千歲大科」2019 年獲文化部公告國家重要民俗;沿革未載香火渡台確切年份(year 留空);光緒15年(1889)「孚佑下民」匾為最早古物紀年",
+    originGroup: "泉州",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "全台五年千歲開基祖廟(陳姓先民 1625 渡台結村起家)"
   }
 ];
