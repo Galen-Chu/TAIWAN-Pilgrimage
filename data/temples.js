@@ -1937,5 +1937,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 109,
+    nameZh: "台南開元寺",
+    nameEn: "Tainan Kaiyuan Temple",
+    mainDeity: "釋迦牟尼佛",
+    addressZh: "台南市北區北園路89號",
+    addressEn: "No. 89, Beiyuan Rd., North Dist., Tainan City",
+    phone: null,
+    website: null,
+    lat: 23.01187,
+    lng: 120.22282,
+    region: "South",
+    foundedYear: 1690,
+    history: "台灣最早官建佛寺,國定古蹟(1985 指定,府城七寺八廟之一);內政部宗教文化地圖逐字:「開元寺原為鄭成功嗣子鄭經(1642-1681)於明永曆34年(1680年)建造之園亭,稱之為北園別館」;「清康熙29年(1690年),總鎮王化行、臺廈道王效宗有鑑於臺灣未有佛寺,因而就北園別館故址改建為寺宇」,稱海會寺——「此即為開元寺建寺的開端」;1720 年《臺灣縣志》首見開元寺名,1777 年蔣元樞大修後冠稱,嘉慶元年一度更名海靖寺,咸豐9年(1859)定名開元寺(區公所頁載嘉慶年間命名,兩說並陳);屬臨濟宗法脈,開山堂供延平郡王神位與日本弘法大師塑像",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
