@@ -2357,5 +2357,23 @@ const temples = [
     lodging: null,
     landingType: "分香子廟",
     landingNote: "金門伍德宮分香(1786 水師護軍渡台)"
+  },
+  {
+    id: 132,
+    nameZh: "道教總廟三清宮",
+    nameEn: "Daoist Headquarters Sanqing Temple",
+    mainDeity: "三清道祖",
+    addressZh: "宜蘭縣冬山鄉得安村三清路123號",
+    addressEn: "No. 123, Sanqing Rd., De'an Village, Dongshan Township, Yilan County",
+    phone: "+886-3-951-5135",
+    website: "https://sanching.org.tw",
+    lat: 24.6722,
+    lng: 121.8122,
+    region: "East",
+    foundedYear: 1971,
+    history: "中華民國道教會指定道教總廟;1970年由前宜蘭縣長陳進東發起,無償提供4.18公頃私有土地於梅花湖畔,1971年動工;主祀玉清元始天尊/上清靈寶天尊/太清道德天尊(一炁化三清);台灣三清信仰由福建道教宮觀傳入;現代機構型建置(非移民攜香渡台),源流不畫邊",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
