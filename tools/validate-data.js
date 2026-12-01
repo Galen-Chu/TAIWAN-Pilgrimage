@@ -58,6 +58,9 @@ temples.forEach(t => {
     errors.push(`${loc}: foundedYear 異常 (${t.foundedYear})`);
   }
   if (t.lodging && !t.lodging.nameZh) errors.push(`${loc}: lodging 缺 nameZh`);
+  if (t.originGroup != null && (typeof t.originGroup !== 'string' || !t.originGroup.trim())) {
+    errors.push(`${loc}: originGroup 必須是非空字串(D16,僅具名出處可考時填)`);
+  }
 });
 
 // ---------- lineage (optional) ----------
