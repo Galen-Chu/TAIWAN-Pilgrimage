@@ -1668,5 +1668,23 @@ const temples = [
     lodging: null,
     landingType: "開基廟",
     landingNote: "全台瑤池金母(慈惠堂系)發祥廟(文化局登錄理由)"
+  },
+  {
+    id: 94,
+    nameZh: "新營太子宮",
+    nameEn: "Xinying Taizi Temple",
+    mainDeity: "中壇元帥",
+    addressZh: "台南市新營區太北里太子宮45-2號",
+    addressEn: "No. 45-2, Taizigong, Taibei Village, Xinying Dist., Tainan City",
+    phone: null,
+    website: "https://taizih.org.tw",
+    lat: 23.29508,
+    lng: 120.27332,
+    region: "South",
+    foundedYear: 1688,
+    history: "全台太子爺信仰祖廟級據點;內政部宗教文化地圖載鄭氏時期許培元、洪濟舟、何世平、周以德、林中成等信士經中壇元帥指點「自原鄉渡海來臺」,於倒風內海汊港登陸後草寮奉祀,康熙27年(1688)倡議建廟於鯉魚池畔;雍正6年(1728)擴建、光緒9年(1883)遷現舊廟址、昭和元年(1926)修建;1999 年公告直轄市定古蹟(舊廟),1980 年另建新廟(1992 竣工);正殿祀金吒/木吒/哪吒三位太子爺(哪吒即中壇元帥);農曆九月聖誕進香潮為台南重要民俗",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "鄭氏時期先民自福建原鄉奉請三太子渡台起家(內政部明載)"
   }
 ];
