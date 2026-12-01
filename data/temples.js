@@ -2319,5 +2319,43 @@ const temples = [
     lodging: null,
     landingType: "開基廟",
     landingNote: "台中最古文昌祠(1797,曾玉音倡建)"
+  },
+  {
+    id: 130,
+    nameZh: "鹿港奉天宮",
+    nameEn: "Lugang Fengtian Temple",
+    mainDeity: "蘇府千歲",
+    addressZh: "彰化縣鹿港鎮中山路460號",
+    addressEn: "No. 460, Zhongshan Rd., Lugang Township, Changhua County",
+    phone: "+886-4-777-6085",
+    website: "https://www.fengtian-temple.org.tw",
+    lat: 24.06003,
+    lng: 120.430099,
+    region: "Central",
+    foundedYear: 1684,
+    history: "蘇府大二三王爺開基祖廟;沿革逐字:「清康熙23年(1684)大王爺率領二名神弟,以神柴化身,在海中漂流」;漁夫外海拾獲神柴,夜間發毫光顯神蹟,村人依三塊神柴分雕大王(文官)/二王(武將)/三王(文武兼備)三尊;源流另說金門伍德宮系(與艋舺/鹿港金門館同源),兩說並存;蘇府大王相傳為媽祖「副駕」;南北大總巡逾一甲子後 2026 年復辦,分香遍及全省",
+    originGroup: "泉州",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "蘇府大二三王爺開基祖廟(1684 神柴漂流)"
+  },
+  {
+    id: 131,
+    nameZh: "艋舺金門館",
+    nameEn: "Bangka Kinmen Hall",
+    mainDeity: "蘇府千歲",
+    addressZh: "台北市萬華區廣州街81巷4弄3號",
+    addressEn: "No. 3, Aly. 4, Ln. 81, Guangzhou St., Wanhua Dist., Taipei City",
+    phone: null,
+    website: null,
+    lat: 25.035321,
+    lng: 121.502982,
+    region: "North",
+    foundedYear: 1786,
+    history: "維基逐字:「清乾隆51年(1786年)臺灣爆發林爽文事件,清廷派協辦大學士福康安統率十萬大軍並由金門提調水師左右兩營前來平亂」「水師官兵由金門『伍德宮』迎奉蘇王爺神像護軍渡海,遂於臺灣建廟立祀」——水師班兵護軍渡台之鏈(與白龍庵同屬官兵攜神模式);另載班兵王士仁自金門東門內校場觀德堂迎奉,初祀於私宅;三度遷建",
+    originGroup: "泉州",
+    lodging: null,
+    landingType: "分香子廟",
+    landingNote: "金門伍德宮分香(1786 水師護軍渡台)"
   }
 ];
