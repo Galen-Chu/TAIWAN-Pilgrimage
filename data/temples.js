@@ -2027,5 +2027,23 @@ const temples = [
     lodging: null,
     landingType: "歷史遺構",
     landingNote: "淨土真宗本願寺派臺灣別院(1901),鐘樓/樹心會館市定古蹟"
+  },
+  {
+    id: 114,
+    nameZh: "新竹神社",
+    nameEn: "Hsinchu Shinto Shrine",
+    mainDeity: "北白川宮能久親王",
+    addressZh: "新竹市北區崧嶺路122號",
+    addressEn: "No. 122, Songling Rd., North Dist., Hsinchu City",
+    phone: null,
+    website: null,
+    lat: 24.792329,
+    lng: 120.952504,
+    region: "North",
+    foundedYear: 1918,
+    history: "日治神社遺構(歷史層);1917年於牛埔山北白川宮御露營紀念碑下方動工、1918年10月25日鎮座祭落成;主祭北白川宮能久親王、開拓三神;戰後未改忠烈祠——1957年警備總部新竹分隊接管,1992年起作為「大陸人民新竹處理中心」(俗稱新竹靖廬)至2018年遷出;新竹神社殘蹟及附屬建築2001年公告市定古蹟;mainDeity 記原祀北白川宮能久親王(D15)",
+    lodging: null,
+    landingType: "歷史遺構",
+    landingNote: "原新竹神社(1918),戰後為新竹靖廬,市定古蹟"
   }
 ];

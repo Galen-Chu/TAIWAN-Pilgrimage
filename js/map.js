@@ -11,6 +11,11 @@ let map = null;
 let markerCluster = null;
 
 /**
+ * D15 歷史遺構層:遺構節點獨立叢集與圖層開關(v6.9)
+ */
+let heritageCluster = null;
+
+/**
  * All temple markers
  */
 let markers = [];
@@ -66,6 +71,30 @@ function initMap() {
 
   map.addLayer(markerCluster);
 
+  // v6.9:D15 歷史遺構層獨立叢集(同叢集設定)
+  heritageCluster = L.markerClusterGroup({
+    showCoverageOnHover: false,
+    maxClusterRadius: 50,
+    spiderfyOnMaxZoom: true,
+    iconCreateFunction: function(cluster) {
+      const count = cluster.getChildCount();
+      let size = 'small';
+
+      if (count > 10) {
+        size = 'medium';
+      }
+      if (count > 20) {
+        size = 'large';
+      }
+
+      return L.divIcon({
+        html: `<div><span>${count}</span></div>`,
+        className: `marker-cluster marker-cluster-${size}`,
+        iconSize: L.point(40, 40)
+      });
+    }
+  });
+
   console.log('Map initialized');
   return map;
 }
@@ -75,7 +104,7 @@ function initMap() {
  * @param {string} deity - Deity name
  * @returns {object} Leaflet icon
  */
-function createDeityIcon(deity, visited) {
+function createDeityIcon(deity, visited, isHeritage) {
   // Icon colors based on deity type
   const deityColors = {
     "媽祖": "#FF6B6B",          // Red-pink for Mazu
@@ -91,12 +120,14 @@ function createDeityIcon(deity, visited) {
     "阿彌陀佛": "#26A69A"       // Teal for Amitabha
   };
 
-  const color = deityColors[deity] || "#C8102E";
+  // D15 歷史遺構層:灰階+⛩ 圖示區別信仰地景歷史層(v6.9)
+  const color = isHeritage ? "#757575" : (deityColors[deity] || "#C8102E");
+  const glyph = isHeritage ? '⛩' : '🛕';
 
   return L.divIcon({
     className: 'custom-div-icon',
     html: `<div class="marker-pin${visited ? ' visited' : ''}" style="background-color: ${color};">
-             <span class="marker-glyph">🛕</span>
+             <span class="marker-glyph">${glyph}</span>
            </div>`,
     iconSize: [30, 42],
     iconAnchor: [15, 42],
@@ -108,7 +139,7 @@ function createDeityIcon(deity, visited) {
 function refreshVisitedMarkers(visitedKeys) {
   markers.forEach(marker => {
     const t = marker.templeData;
-    marker.setIcon(createDeityIcon(t.mainDeity, visitedKeys.has('t' + t.id)));
+    marker.setIcon(createDeityIcon(t.mainDeity, visitedKeys.has('t' + t.id), t.landingType === '歷史遺構'));
   });
 }
 
@@ -195,7 +226,7 @@ function createPopupContent(temple) {
  * @returns {object} Leaflet marker
  */
 function createMarker(temple) {
-  const icon = createDeityIcon(temple.mainDeity);
+  const icon = createDeityIcon(temple.mainDeity, false, temple.landingType === '歷史遺構');
   const marker = L.marker([temple.lat, temple.lng], { icon });
 
   // Bind popup
@@ -217,16 +248,20 @@ function createMarker(temple) {
 
 /**
  * Create all markers from temple data
+ * v6.9:D15 歷史遺構節點分流入 heritageCluster(獨立圖層開關),其餘入精選叢集
  * @param {array} temples - Array of temple data objects
  */
 function createAllMarkers(temples) {
   templeData = temples;
   markers = temples.map(temple => createMarker(temple));
 
-  // Add all markers to cluster
-  markerCluster.addLayers(markers);
+  const heritageMarkers = markers.filter(m => m.templeData.landingType === '歷史遺構');
+  const curatedMarkers = markers.filter(m => m.templeData.landingType !== '歷史遺構');
 
-  console.log(`Created ${markers.length} markers`);
+  markerCluster.addLayers(curatedMarkers);
+  heritageCluster.addLayers(heritageMarkers);
+
+  console.log(`Created ${markers.length} markers (${curatedMarkers.length} curated, ${heritageMarkers.length} heritage)`);
 }
 
 /**
@@ -372,12 +407,14 @@ function initLayeredMap() {
 
   L.control.layers(null, {
     '精選廟宇': markerCluster,
+    '歷史遺構層(D15)': heritageCluster,
     '全量廟宇(約 1.2 萬筆,首次開啟需載入)': baseCluster,
     '源流連結': lineageGroup
   }, { collapsed: false, position: 'topright' }).addTo(map);
 
-  // 源流連結預設開啟(僅加入 control 不會自動顯示)
+  // 源流連結與歷史遺構層預設開啟(僅加入 control 不會自動顯示)
   lineageGroup.addTo(map);
+  heritageCluster.addTo(map);
 
   // O2:源流圖例(右下角,可摺疊)
   window.lineageLayerModule.addLegend(map);
@@ -421,11 +458,12 @@ function updateMarkerPopups() {
 function filterMarkers(selectedDeities, selectedRegions, lodgingOnly, selectedOrigins) {
   const origins = selectedOrigins || [];
 
-  // Clear all markers from cluster
+  // Clear both clusters (v6.9: 遺構層同步套用篩選)
   markerCluster.clearLayers();
+  heritageCluster.clearLayers();
 
   // Filter and add back matching markers
-  const filteredMarkers = markers.filter(marker => {
+  const match = marker => {
     const temple = marker.templeData;
     const deityMatch = selectedDeities.length === 0 || selectedDeities.includes(temple.mainDeity);
     const regionMatch = selectedRegions.length === 0 || selectedRegions.includes(temple.region);
@@ -433,9 +471,14 @@ function filterMarkers(selectedDeities, selectedRegions, lodgingOnly, selectedOr
     // D16:原鄉為節點屬性,僅作用於精選標記;未標記節點(含遺構)於勾選時隱藏
     const originMatch = origins.length === 0 || (temple.originGroup && origins.includes(temple.originGroup));
     return deityMatch && regionMatch && lodgingMatch && originMatch;
-  });
+  };
 
-  markerCluster.addLayers(filteredMarkers);
+  const filteredMarkers = markers.filter(match);
+  const filteredHeritage = filteredMarkers.filter(m => m.templeData.landingType === '歷史遺構');
+  const filteredCurated = filteredMarkers.filter(m => m.templeData.landingType !== '歷史遺構');
+
+  markerCluster.addLayers(filteredCurated);
+  heritageCluster.addLayers(filteredHeritage);
 
   // v1.0:全量底圖同步套用篩選(未載入時為 no-op;底層無 originGroup 欄位,原鄉勾選時全隱)
   if (window.baseLayerModule) {
