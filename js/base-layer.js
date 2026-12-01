@@ -147,12 +147,16 @@ function basePopupContent(t) {
  * @param {array} systems - 選取的 canonical 神明(空陣列=全部)
  * @param {array} regions - 選取的區域(空陣列=全部)
  * @param {boolean} [lodgingOnly] - 僅顯示有香客大樓者;底層登記資料無住宿欄位,勾選時全隱(D5)
+ * @param {array} [selectedOrigins] - 原鄉族群標籤(D16);底層登記資料無 originGroup 欄位,勾選時全隱
  */
-function applyBaseFilter(systems, regions, lodgingOnly) {
+function applyBaseFilter(systems, regions, lodgingOnly, selectedOrigins) {
   if (!baseLayer.loaded || !baseLayer.cluster) return;
+  const origins = selectedOrigins || [];
   const filtered = baseLayer.allMarkers.filter(function(m) {
     const t = m.baseData;
     if (lodgingOnly) return false;
+    // D16:底層登記資料無 originGroup 欄位,原鄉篩選勾選時全隱(同 D5 先例)
+    if (origins.length > 0) return false;
     const systemMatch =
       systems.length === 0 ||
       (t.deitySystems && t.deitySystems.some(s => systems.includes(s)));

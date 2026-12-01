@@ -54,23 +54,34 @@ lineages.forEach(l => {
 
 const DECODERS = ['utf-8', 'big5', 'utf-16le'];
 
-async function checkUrl(url, keywords, allowRetry = true) {
+// 雙 UA 策略(2026-12-01):先以自述 UA(Wikipedia 依機器人政策對自述客戶端較寬容,
+// 瀏覽器仿冒 UA 曾致全面 429);4xx 時退回瀏覽器 UA 重試(pixnet 等站反而擋自述 UA)。
+const UAS = [
+  'TAIWAN-Pilgrimage-evidence-check/1.0 (+https://github.com/Galen-Chu/TAIWAN-Pilgrimage)',
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
+];
+
+async function checkUrl(url, keywords, phase = 0) {
   const started = Date.now();
   try {
     const res = await fetch(url, {
       redirect: 'follow',
       signal: AbortSignal.timeout(TIMEOUT_MS),
       headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
+        'User-Agent': UAS[Math.min(phase, UAS.length - 1)],
         'Accept': 'text/html,application/xhtml+xml,*/*;q=0.8',
         'Accept-Language': 'zh-TW,zh;q=0.9'
       }
     });
 
-    if (res.status === 429 && allowRetry) {
-      // 防爬限流(2026-11-30:Wikipedia 對腳本節奏常回 429):退避後單次重試
+    if (phase === 0 && res.status >= 400) {
+      // 自述 UA 被拒:退回瀏覽器 UA 重試一次
+      return checkUrl(url, keywords, 1);
+    }
+    if (res.status === 429 && phase < 2) {
+      // 防爬限流:退避後以瀏覽器 UA 單次重試
       await new Promise(resolve => setTimeout(resolve, RETRY_AFTER_429_MS));
-      return checkUrl(url, keywords, false);
+      return checkUrl(url, keywords, phase + 1);
     }
 
     const result = {

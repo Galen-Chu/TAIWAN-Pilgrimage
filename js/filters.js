@@ -5,6 +5,7 @@
  */
 let selectedDeities = [];
 let selectedRegions = [];
+let selectedOrigins = [];
 let lodgingOnly = false;
 
 /**
@@ -15,17 +16,23 @@ let lodgingOnly = false;
 function extractFilterOptions(temples) {
   const deities = [...new Set(temples.map(t => t.mainDeity))];
   const regions = [...new Set(temples.map(t => t.region))];
+  // D16:原鄉族群標籤僅存在於已標記的精選節點(originGroup 選填)
+  const origins = [...new Set(temples.filter(t => t.originGroup).map(t => t.originGroup))];
 
   // Count occurrences
   const deityCounts = {};
   const regionCounts = {};
+  const originCounts = {};
 
   temples.forEach(temple => {
     deityCounts[temple.mainDeity] = (deityCounts[temple.mainDeity] || 0) + 1;
     regionCounts[temple.region] = (regionCounts[temple.region] || 0) + 1;
+    if (temple.originGroup) {
+      originCounts[temple.originGroup] = (originCounts[temple.originGroup] || 0) + 1;
+    }
   });
 
-  return { deities, regions, deityCounts, regionCounts };
+  return { deities, regions, origins, deityCounts, regionCounts, originCounts };
 }
 
 /**
@@ -33,7 +40,7 @@ function extractFilterOptions(temples) {
  * @param {array} temples - Array of temple data objects
  */
 function createFilterUI(temples) {
-  const { deities, regions, deityCounts, regionCounts } = extractFilterOptions(temples);
+  const { deities, regions, origins, deityCounts, regionCounts, originCounts } = extractFilterOptions(temples);
 
   // Create deity filters
   const deityFiltersContainer = document.getElementById('deity-filters');
@@ -60,6 +67,20 @@ function createFilterUI(temples) {
     const checkbox = createFilterCheckbox('region', region, label);
     regionFiltersContainer.appendChild(checkbox);
   });
+
+  // D16:依原鄉族群篩選(僅列出已標記節點;未標記節點於勾選時隱藏)
+  const originFiltersContainer = document.getElementById('origin-filters');
+  if (originFiltersContainer) {
+    originFiltersContainer.innerHTML = '';
+
+    origins.sort().forEach(origin => {
+      const count = originCounts[origin];
+      const label = `${origin} (${count})`;
+
+      const checkbox = createFilterCheckbox('origin', origin, label);
+      originFiltersContainer.appendChild(checkbox);
+    });
+  }
 }
 
 /**
@@ -107,6 +128,8 @@ function handleFilterChange(event) {
       selectedDeities.push(value);
     } else if (type === 'region' && !selectedRegions.includes(value)) {
       selectedRegions.push(value);
+    } else if (type === 'origin' && !selectedOrigins.includes(value)) {
+      selectedOrigins.push(value);
     }
   } else {
     // Remove from selected filters
@@ -114,6 +137,8 @@ function handleFilterChange(event) {
       selectedDeities = selectedDeities.filter(d => d !== value);
     } else if (type === 'region') {
       selectedRegions = selectedRegions.filter(r => r !== value);
+    } else if (type === 'origin') {
+      selectedOrigins = selectedOrigins.filter(o => o !== value);
     }
   }
 
@@ -134,7 +159,7 @@ function handleLodgingFilterChange(event) {
  * Apply filters to markers
  */
 function applyFilters() {
-  window.mapModule.filter(selectedDeities, selectedRegions, lodgingOnly);
+  window.mapModule.filter(selectedDeities, selectedRegions, lodgingOnly, selectedOrigins);
 }
 
 /**
@@ -143,6 +168,7 @@ function applyFilters() {
 function clearFilters() {
   selectedDeities = [];
   selectedRegions = [];
+  selectedOrigins = [];
   lodgingOnly = false;
 
   // Uncheck all checkboxes
@@ -201,6 +227,14 @@ function getLodgingOnly() {
   return lodgingOnly;
 }
 
+/**
+ * Get selected origin groups (D16)
+ * @returns {array} Array of selected origin labels
+ */
+function getSelectedOrigins() {
+  return selectedOrigins;
+}
+
 // Export functions for use in other modules
 window.filtersModule = {
   init: initFilters,
@@ -208,5 +242,6 @@ window.filtersModule = {
   clear: clearFilters,
   getSelectedDeities: getSelectedDeities,
   getSelectedRegions: getSelectedRegions,
-  getLodgingOnly: getLodgingOnly
+  getLodgingOnly: getLodgingOnly,
+  getSelectedOrigins: getSelectedOrigins
 };

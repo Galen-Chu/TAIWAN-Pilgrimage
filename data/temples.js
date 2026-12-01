@@ -1864,5 +1864,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 105,
+    nameZh: "蘇厝第一代天府真護宮",
+    nameEn: "Sucai Zhenhu Temple",
+    mainDeity: "李府千歲",
+    addressZh: "台南市安定區蘇厝里293之2號",
+    addressEn: "No. 293-2, Sucuo Village, Anding Dist., Tainan City",
+    phone: null,
+    website: null,
+    lat: 23.126369,
+    lng: 120.251099,
+    region: "South",
+    foundedYear: null,
+    history: "主祀代天巡狩李府千歲(五府千歲之首,相傳唐開國功臣李大亮);沿革引《南瀛文獻》第九卷(民國53年):台灣奉祀玉敕代天巡狩者「最早其本據為柳營(俗稱遊王),其次傳往安定之蘇厝,蘇厝又接往西港」;清朝年間查畝營放流王船停靠曾文溪畔林厝庄舊址,經玄天上帝神意留祀保境,後林厝庄與蘇厝庄共建「蘇林二庄代天府」;民國49年(1960)起易廟號為第一代天府真護宮建新廟於現址;民國47年李府千歲往柳營過爐後打造檜木王船;三年一科王船祭2009年登錄台南縣定文化資產",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "代天巡狩李府千歲開基主神廟(王船留祀起家)"
   }
 ];
