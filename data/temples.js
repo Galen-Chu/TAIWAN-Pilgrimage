@@ -1882,5 +1882,23 @@ const temples = [
     lodging: null,
     landingType: "開基廟",
     landingNote: "代天巡狩李府千歲開基主神廟(王船留祀起家)"
+  },
+  {
+    id: 106,
+    nameZh: "西港慶安宮",
+    nameEn: "Xigang Qing'an Temple",
+    mainDeity: "媽祖",
+    addressZh: "台南市西港區慶安路32號",
+    addressEn: "No. 32, Qing'an Rd., Xigang Dist., Tainan City",
+    phone: null,
+    website: null,
+    lat: 23.12135,
+    lng: 120.201742,
+    region: "South",
+    foundedYear: 1712,
+    history: "主祀天上聖母(西港媽);《臺南州祠廟名鑑》載康熙51年(1712)謝厝謝大存倡建(另有打鐵庄王長泰倡建說);最初以南海埔城隍爺為主神(境主公廟),分靈鹿耳門媽祖廟後改祀天上聖母;二樓凌霄寶殿奉玉皇上帝/三官大帝/代天巡狩十二瘟王,存「代天府」匾(1848);「西港刈香」(臺灣第一香)三年一科(丑辰未戌年),內政部宗教文化地圖載源於乾隆49年(1784)八份姑媽宮香科、清道光3年(1823)第14科起由慶安宮接辦,2008 年登錄台南市定民俗;真護宮沿革引《南瀛文獻》載代天巡狩信仰「蘇厝又接往西港」一說,慶安宮自身出處未載此線,兩說並存不畫邊(俟文獻)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
