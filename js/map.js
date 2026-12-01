@@ -319,6 +319,13 @@ function showTempleModal(templeId) {
     </div>
     ` : ''}
 
+    ${temple.originGroup ? `
+    <div class="modal-section">
+      <strong>${window.i18n.getText('originLabel')}</strong>
+      <p>${temple.originGroup}</p>
+    </div>
+    ` : ''}
+
     ${temple.lodging ? `
     <div class="modal-section">
       <strong>${window.i18n.getText('lodgingLabel')}</strong>
@@ -387,7 +394,8 @@ function initLayeredMap() {
         const selectedDeities = window.filtersModule ? window.filtersModule.getSelectedDeities() : [];
         const selectedRegions = window.filtersModule ? window.filtersModule.getSelectedRegions() : [];
         const lodgingOnly = window.filtersModule ? window.filtersModule.getLodgingOnly() : false;
-        window.baseLayerModule.applyFilter(selectedDeities, selectedRegions, lodgingOnly);
+        const selectedOrigins = window.filtersModule ? window.filtersModule.getSelectedOrigins() : [];
+        window.baseLayerModule.applyFilter(selectedDeities, selectedRegions, lodgingOnly, selectedOrigins);
       });
     }
   });
@@ -404,12 +412,15 @@ function updateMarkerPopups() {
 }
 
 /**
- * Filter markers based on selected deities, regions, and lodging availability
+ * Filter markers based on selected deities, regions, lodging, and origin groups
  * @param {array} selectedDeities - Array of selected deity names
  * @param {array} selectedRegions - Array of selected region names
  * @param {boolean} [lodgingOnly] - True to show only temples with lodging (D5)
+ * @param {array} [selectedOrigins] - Selected origin group labels (D16;未標記節點於勾選時隱藏)
  */
-function filterMarkers(selectedDeities, selectedRegions, lodgingOnly) {
+function filterMarkers(selectedDeities, selectedRegions, lodgingOnly, selectedOrigins) {
+  const origins = selectedOrigins || [];
+
   // Clear all markers from cluster
   markerCluster.clearLayers();
 
@@ -419,17 +430,19 @@ function filterMarkers(selectedDeities, selectedRegions, lodgingOnly) {
     const deityMatch = selectedDeities.length === 0 || selectedDeities.includes(temple.mainDeity);
     const regionMatch = selectedRegions.length === 0 || selectedRegions.includes(temple.region);
     const lodgingMatch = !lodgingOnly || temple.lodging != null;
-    return deityMatch && regionMatch && lodgingMatch;
+    // D16:原鄉為節點屬性,僅作用於精選標記;未標記節點(含遺構)於勾選時隱藏
+    const originMatch = origins.length === 0 || (temple.originGroup && origins.includes(temple.originGroup));
+    return deityMatch && regionMatch && lodgingMatch && originMatch;
   });
 
   markerCluster.addLayers(filteredMarkers);
 
-  // v1.0:全量底圖同步套用篩選(未載入時為 no-op)
+  // v1.0:全量底圖同步套用篩選(未載入時為 no-op;底層無 originGroup 欄位,原鄉勾選時全隱)
   if (window.baseLayerModule) {
-    window.baseLayerModule.applyFilter(selectedDeities, selectedRegions, lodgingOnly);
+    window.baseLayerModule.applyFilter(selectedDeities, selectedRegions, lodgingOnly, origins);
   }
 
-  // O2:源流線同步套用篩選(未初始化時為 no-op;網絡勾選優先於神明篩選)
+  // O2:源流線同步套用篩選(未初始化時為 no-op;網絡勾選優先於神明篩選;原鄉為節點屬性,不影響源流線可見性)
   if (window.lineageLayerModule) {
     window.lineageLayerModule.applyFilter();
   }

@@ -18,6 +18,9 @@ const translations = {
     // Filters
     filterByDeity: "依神明篩選",
     filterByRegion: "依地區篩選",
+    filterByOrigin: "依原鄉族群篩選",
+    originNote: "僅精選落地點已標記原鄉(D16,具名出處可考者);全量底層無此欄位,勾選時底層暫隱",
+    originLabel: "原鄉族群",
     filterByNetwork: "源流網絡",
     networkFilterNote: "源流線:勾選網絡時以此為準;未勾選時跟隨神明篩選",
     clearFilters: "清除篩選",
