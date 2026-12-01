@@ -2045,5 +2045,41 @@ const temples = [
     lodging: null,
     landingType: "歷史遺構",
     landingNote: "原新竹神社(1918),戰後為新竹靖廬,市定古蹟"
+  },
+  {
+    id: 115,
+    nameZh: "花蓮港神社",
+    nameEn: "Karenko Shinto Shrine",
+    mainDeity: "延平郡王",
+    addressZh: "花蓮縣花蓮市復興新村82號",
+    addressEn: "No. 82, Fuxing New Village, Hualien City, Hualien County",
+    phone: null,
+    website: null,
+    lat: 23.98543,
+    lng: 121.61115,
+    region: "East",
+    foundedYear: 1916,
+    history: "日治神社遺構(歷史層);「1916年,選定了今日忠烈祠的所在地,建立花蓮港神社,供奉天照大神、北白川宮能久親王與開拓三神」(1921年列格縣社);1980-81年原址改建為中國宮殿式建築,現為花蓮縣忠烈祠(主殿+仰仁殿+崇德殿);「祠內供祀有鄭成功、劉永福、邱逢甲等民族英雄及對國家民族有貢獻者之烈士」;mainDeity 記現況奉祀之延平郡王(D15)",
+    lodging: null,
+    landingType: "歷史遺構",
+    landingNote: "原花蓮港神社(1916),現花蓮縣忠烈祠(1981 改建)"
+  },
+  {
+    id: 116,
+    nameZh: "台中神社",
+    nameEn: "Taichung Shinto Shrine",
+    mainDeity: "北白川宮能久親王",
+    addressZh: "台中市北區雙十路二段30號(現址孔子廟)",
+    addressEn: "No. 30, Sec. 2, Shuangshi Rd., North Dist., Taichung City",
+    phone: null,
+    website: null,
+    lat: 24.154389,
+    lng: 120.68996,
+    region: "Central",
+    foundedYear: 1912,
+    history: "日治神社遺構(歷史層);第一代1912年10月27日於台中公園北門樓北方鎮座;第二代1940年10月竣工於新高町(1942年升格國幣小社),主祭北白川宮能久親王、大國魂命、大己貴命、少彥名命;戰後主殿1946年改臺中縣忠烈祠,原址曾設空軍子弟小學,1967年起改建臺中市孔子廟(1976年落成,現址雙十路二段30號);1972年臺日斷交後第二代建物拆除,園區遺構僅存鳥居(2000年尋回補柱)、銅馬、石獅與奉獻碑;mainDeity 記原祀北白川宮能久親王,遺址座標取自現址孔子廟(D15)",
+    lodging: null,
+    landingType: "歷史遺構",
+    landingNote: "原台中神社(1912/1940),現址孔子廟與忠烈祠"
   }
 ];
