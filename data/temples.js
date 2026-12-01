@@ -1900,5 +1900,42 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 107,
+    nameZh: "松山慈惠堂",
+    nameEn: "Songshan Cihui Temple",
+    mainDeity: "瑤池金母",
+    addressZh: "台北市信義區福德街251巷33號",
+    addressEn: "No. 33, Ln. 251, Fude St., Xinyi Dist., Taipei City",
+    phone: null,
+    website: "https://www.sstht.org.tw",
+    lat: 25.03654,
+    lng: 121.58751,
+    region: "North",
+    foundedYear: 1969,
+    history: "北部瑤池金母信仰重鎮;官網沿革逐字:「開山郭堂主葉子女士承天命,於民國58年(1969)在基隆路自宅開堂設教」,金母扶鸞賜名松山慈惠堂(內政部頁載創建民國57年1968,年份兩說);民國59年(1970)遷興安街之際「前往花蓮慈惠總堂,請回印令,承傳母命」;民國74年(1985)完成瑤池金母安座大典;內政部頁載「凡以『慈惠堂』為廟名者,皆主祀瑤池金母」",
+    lodging: null,
+    landingType: null,
+    landingNote: null
+  },
+  {
+    id: 108,
+    nameZh: "平鎮三崇宮",
+    nameEn: "Pingzhen Sanchong Temple",
+    mainDeity: "三官大帝",
+    addressZh: "桃園市平鎮區振興西路112號之1",
+    addressEn: "No. 112-1, Zhenxing W. Rd., Pingzhen Dist., Taoyuan City",
+    phone: null,
+    website: null,
+    lat: 24.945869,
+    lng: 121.2145,
+    region: "North",
+    foundedYear: null,
+    history: "沿革逐字:「本宮奉祀三官大帝,緣自大陸福建漳州府先民渡台,隨即恭迎三界爺『香爐』早晚奉祀,清朝乾隆三十年間,卜居安平鎮北勢庄」(1765);早期無金身廟宇,每年臨時搭設三界壇舉行祭典、擲筊定翌年爐主輪流恭迎香爐(三官大帝爐主輪祀制的典型實例);民國69年(1980)奠基興建、70年(1981)竣工取名三崇宮;唐山香火來源屬府級攜爐層級,無具名祖廟",
+    originGroup: "漳州",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
