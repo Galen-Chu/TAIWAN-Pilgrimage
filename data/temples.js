@@ -2,7 +2,7 @@
 // 資料模型:docs/CONCEPT.md「三、資料模型草案」
 //
 // 語言政策(D6,2026-08-18):中文為主;nameEn/addressEn 僅精選落地點提供
-// landingType:"歷史登陸點" | "開基廟" | "祖廟" | "分香子廟" | null(一般廟宇)
+// landingType:"歷史登陸點" | "開基廟" | "祖廟" | "分香子廟" | "歷史遺構"(D15) | null(一般廟宇)
 // foundedYear:僅高信心時填寫,其餘 null(沿革待考者不填年代)
 // lodging:香客大樓屬性(D5,2026-08-18 舊 pilgrim-data.js 降階併入)
 // 座標:2026-08-21 依內政部 8203 登記座標複校,修正 9 處顯著偏差
@@ -1776,5 +1776,59 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 100,
+    nameZh: "桃園忠烈祠(桃園神社)",
+    nameEn: "Taoyuan Martyrs' Shrine (Taoyuan Shinto Shrine)",
+    mainDeity: "天照大神",
+    addressZh: "桃園市桃園區成功路三段200號",
+    addressEn: "No. 200, Sec. 3, Chenggong Rd., Taoyuan Dist., Taoyuan City",
+    phone: null,
+    website: null,
+    lat: 25.006375,
+    lng: 121.325344,
+    region: "North",
+    foundedYear: 1938,
+    history: "日治神社遺構(歷史層);1936年桃園郡郡守宮野為長配合總督府神道普及政策而建,1938年6月10日落成,1945年升縣社;1946年新竹縣政府改建為忠烈祠(以鄭成功為主神安奉),1950年改稱桃園縣忠烈祠(現桃園市);1985年拆除計畫獲保留,為全台保存最完整之神社建築;1994年公告直轄市定古蹟(祠堂類);mainDeity 記原祀天照大神,現況祭祀忠烈先烈(D15)",
+    lodging: null,
+    landingType: "歷史遺構",
+    landingNote: "日治桃園神社(1938),1946 年改制忠烈祠,全台保存最完整神社建築"
+  },
+  {
+    id: 101,
+    nameZh: "吉安慶修院",
+    nameEn: "Ji'an Qingxiuyuan (Yoshino Teaching Hall)",
+    mainDeity: "弘法大師",
+    addressZh: "花蓮縣吉安鄉中興路345-1號",
+    addressEn: "No. 345-1, Zhongxing Rd., Ji'an Township, Hualien County",
+    phone: null,
+    website: null,
+    lat: 23.97378,
+    lng: 121.56495,
+    region: "East",
+    foundedYear: 1917,
+    history: "日治日本佛教遺構(歷史層);1917年(大正6年)真言宗吉野布教所,創立者川端滿二,屬吉野移民村(今吉安鄉)信仰中心;供弘法大師空海、不動明王與毘沙門天王;1997年列縣定古蹟,為花東地區唯一保存之日式佛寺文化資產;mainDeity 記現況主祀弘法大師空海(D15)",
+    lodging: null,
+    landingType: "歷史遺構",
+    landingNote: "真言宗吉野布教所(1917),花東唯一日式佛寺古蹟"
+  },
+  {
+    id: 102,
+    nameZh: "臨濟護國禪寺",
+    nameEn: "Rinzai Gokokuji Temple",
+    mainDeity: "釋迦牟尼佛",
+    addressZh: "台北市中山區玉門街9號",
+    addressEn: "No. 9, Yumen St., Zhongshan Dist., Taipei City",
+    phone: null,
+    website: null,
+    lat: 25.07252,
+    lng: 121.520917,
+    region: "North",
+    foundedYear: 1900,
+    history: "日治日本佛教遺構(歷史層);1900年始建(兒玉源太郎題名)、1912年舉行入佛式,為日本臨濟宗妙心寺派在台傳教根本道場;大雄寶殿與山門1998年指定市定古蹟(現直轄市定古蹟,保存區含石板路/石砌台階/八角塔石台基/開山始祖墓);mainDeity 記現況大雄寶殿釋迦牟尼佛(D15)",
+    lodging: null,
+    landingType: "歷史遺構",
+    landingNote: "臨濟宗妙心寺派在台根本道場(1900),大雄寶殿與山門為市定古蹟"
   }
 ];

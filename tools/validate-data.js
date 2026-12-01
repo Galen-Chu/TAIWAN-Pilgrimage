@@ -10,7 +10,7 @@ const dataDir = path.join(__dirname, '..', 'data');
 
 function loadGlobal(filePath, varNames) {
   const src = fs.readFileSync(filePath, 'utf8');
-  if (src.includes('�')) {
+  if (src.includes('\uFFFD')) {
     console.error(`[error] ${filePath} 含損壞字元(U+FFFD),請修復後再驗證`);
     process.exit(1);
   }
@@ -18,7 +18,7 @@ function loadGlobal(filePath, varNames) {
   return fn();
 }
 
-const LANDING_TYPES = ['歷史登陸點', '開基廟', '祖廟', '分香子廟'];
+const LANDING_TYPES = ['歷史登陸點', '開基廟', '祖廟', '分香子廟', '歷史遺構'];
 const REGIONS = ['North', 'Central', 'South', 'East', 'Islands'];
 const RELATIONS = ['分香', '謁祖進香', '割火', '遶境', '承繼', '法脈', '輪祀'];
 const STATUSES = ['確定', '存爭議', '待查'];
