@@ -2117,5 +2117,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 119,
+    nameZh: "基隆靈泉禪寺",
+    nameEn: "Keelung Lingquan Temple",
+    mainDeity: "釋迦牟尼佛",
+    addressZh: "基隆市信義區六和街1號",
+    addressEn: "No. 1, Liuhe St., Xinyi Dist., Keelung City",
+    phone: null,
+    website: null,
+    lat: 25.116303,
+    lng: 121.764198,
+    region: "North",
+    foundedYear: 1903,
+    history: "曹洞宗月眉山派本山,日治臺灣佛教四大法脈之一(月眉山派);「1900年,福州湧泉寺善智與妙密法師渡海來基隆奠濟宮宣教」;1903年開山祖善慧法師完成佛殿等工程,「由湧泉寺性進法師取名『靈泉寺』」;得日本政府贊助與日本曹洞宗建立合作,大弟子德融為首位赴日研習佛法之臺灣僧侶;開山堂(1901)/靈泉禪寺佛殿/靈泉三塔(1918)列基隆市歷史建築,1914年雲板列古物;1914年善慧上人兼任台南法華寺住持(法脈南傳)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
