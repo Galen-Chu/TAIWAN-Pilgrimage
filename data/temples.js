@@ -1632,5 +1632,41 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 92,
+    nameZh: "花蓮勝安宮",
+    nameEn: "Hualien Shengan Temple",
+    mainDeity: "瑤池金母",
+    addressZh: "花蓮縣吉安鄉慈惠三街118號",
+    addressEn: "No. 118, Cihui 3rd St., Ji'an Township, Hualien County",
+    phone: "+886-3-852-8658",
+    website: "http://www.sheng-an.org.tw",
+    lat: 23.977904,
+    lng: 121.586703,
+    region: "East",
+    foundedYear: null,
+    history: "台灣王母娘娘信仰起家點;花蓮縣文化局登錄資料載「歲次戊子年(民國37年)農曆六月初三日」瑤池金母「聖駕下凡,發祥於花蓮市郊田浦荒野丘地的一間小茅屋中,廣收50位契子女」(維基等載1949年,年份兩說並陳);本址即顯靈聖地,園區存「下降聖跡紀念碑」;與隔鄰慈惠堂同源分立(內政部知識網:兩廟實為本來同一廟宇的信徒分出),形成黃衣/青衣兩系;主祀虛空無極天上王母娘娘;2013 年「王母娘娘遶境活動」登錄民俗類文化資產(三年小遶境/五年大遶境,具收圓意涵)",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "台灣王母娘娘信仰起家點(1948 顯靈,聖跡碑存園區)"
+  },
+  {
+    id: 93,
+    nameZh: "花蓮聖地慈惠堂總堂",
+    nameEn: "Hualien Cihuitang Headquarters",
+    mainDeity: "瑤池金母",
+    addressZh: "花蓮縣吉安鄉慈惠三街136號",
+    addressEn: "No. 136, Cihui 3rd St., Ji'an Township, Hualien County",
+    phone: null,
+    website: "https://tsuhui.com.tw",
+    lat: 23.977937,
+    lng: 121.585897,
+    region: "East",
+    foundedYear: 1950,
+    history: "全台瑤池金母信仰發祥廟(花蓮縣文化局登錄理由:「慈惠堂瑤池金母信仰以花蓮為發祥地,再傳布至其他縣市,乃是從臺灣東部傳往西部的宗教特例」);民國39年(1950)建廟,主祀瑤池金母(金母娘娘),與隔鄰勝安宮同源分立(內政部知識網:兩廟實為本來同一廟宇的信徒分出);2003 年統計慈惠堂系全台分支約 900 間;母娘信仰內涵承齋教/鸞堂無生老母傳統(先天道淵源);「聖地慈惠堂總堂開堂紀念日」登錄民俗類文化資產(2013 公告)",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "全台瑤池金母(慈惠堂系)發祥廟(文化局登錄理由)"
   }
 ];
