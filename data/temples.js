@@ -2378,5 +2378,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 133,
+    nameZh: "彰化南瑤宮",
+    nameEn: "Changhua Nanyao Temple",
+    mainDeity: "媽祖",
+    addressZh: "彰化縣彰化市南瑤路43號",
+    addressEn: "No. 43, Nanyao Rd., Changhua City, Changhua County",
+    phone: null,
+    website: null,
+    lat: 24.067726,
+    lng: 120.538514,
+    region: "Central",
+    foundedYear: 1738,
+    history: "俗稱彰化媽/南門媽,縣定古蹟;維基逐字:「相傳約在1723年(清雍正元年),彰化設縣,窯工楊謙自諸羅縣(今嘉義縣)笨港南街來此應募工事,隨身攜帶媽祖香火袋庇身」;「1738年(清乾隆3年),瓦磘莊民陳氏捐地建祠,時稱媽祖宮,同年11月,總理吳佳聲、黃景祺、林君、賴武等發起募資興建殿宇,雕塑五尊神像」正式定名南瑤宮;「分靈自古笨港天后宮」;建廟年份沿革碑刻為1749年(乾隆14年),與1738年之說相差11年(兩說並存);笨港香火→彰化的境內移民分香實例;南瑤宮媽祖會組織龐大(十大会),香場遍布中彰投",
+    lodging: null,
+    landingType: "分香子廟",
+    landingNote: "笨港天后宮分香(1738 楊謙攜香火)"
   }
 ];
