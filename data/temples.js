@@ -2474,5 +2474,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 139,
+    nameZh: "高雄三鳳宮",
+    nameEn: "Kaohsiung Sanfong Temple",
+    mainDeity: "中壇元帥",
+    addressZh: "高雄市三民區河北二路134號",
+    addressEn: "No. 134, Hebei 2nd Rd., Sanmin Dist., Kaohsiung City",
+    phone: null,
+    website: "https://www.sunfong.org.tw",
+    lat: 22.635843,
+    lng: 120.294164,
+    region: "South",
+    foundedYear: 1673,
+    history: "舊名三鳳亭,高雄三塊厝信仰中心;維基逐字:「初建於明鄭永曆廿七年(1673年),舊名三鳳亭,所奉主神為中壇元帥(李哪吒)」;明鄭時期主神「分靈於鼓山龍水港化龍宮」——高雄境內分香;「三鳳」以三塊厝與鳳鼻頭山首字命名(一說因三塊厝港/凹子底港/龍水港三水域);每年農曆九月九日中壇元帥聖誕,分靈全國各地廟宇齊聚謁祖;1964 年遷建現址",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
