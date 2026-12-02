@@ -2654,5 +2654,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 149,
+    nameZh: "臺灣省城隍廟",
+    nameEn: "Taiwan Provincial City God Temple",
+    mainDeity: "城隍爺",
+    addressZh: "台北市中正區武昌街一段14號",
+    addressEn: "No. 14, Sec. 1, Wuchang St., Zhongzheng Dist., Taipei City",
+    phone: "+886-2-2361-5080",
+    website: "http://www.citygod.tw",
+    lat: 25.04397,
+    lng: 121.512802,
+    region: "North",
+    foundedYear: 1945,
+    history: "官祀城隍法統承繼之例:光緒7年(1881)籌建臺灣省北城內府縣城隍廟於府治撫臺衙後(今延平南路與漢口街口),奉祀府縣二城隍,官吏朔望參拜;日治拆毀後信徒私奉神祇於榮町;民國34年(1945)城中區首任區長林阿九集資於武昌街現址重興臺灣省城隍廟,36年(1947)落成;聖誕訂於光復節(10月25日),全台罕見以國曆節慶為聖誕之宮廟(廟址光復里同呼應);與臺灣府城隍廟(1669 陳永華建東寧府城隍,同於開基永華宮奉迎廣澤尊王之陳永華)、新竹都城隍廟(1891 晉封威靈公)、台北霞海城隍廟(1821 同安移民攜入)構成台灣城隍官祀/移民型四大代表",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
