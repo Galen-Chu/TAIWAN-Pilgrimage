@@ -2888,5 +2888,41 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 162,
+    nameZh: "噶瑪噶居寺",
+    nameEn: "Karma Kagyu Monastery",
+    mainDeity: "釋迦牟尼佛",
+    addressZh: "台南市左鎮區左鎮里91之2號",
+    addressEn: "No. 91-2, Zuozhen Village, Zuozhen Dist., Tainan City",
+    phone: "+886-6-573-2103",
+    website: "https://www.lopon.org.tw",
+    lat: 23.051861,
+    lng: 120.401398,
+    region: "South",
+    foundedYear: 1986,
+    history: "藏傳佛教噶瑪噶舉派(白教)在台首座叢林寺院;第三世洛本天津仁波切(首位台灣出生祖古/活佛)1986 年 27 歲開山啟建——1985 年夏瑪巴仁波切來台後籌建(當時噶舉在台尚無具規模叢林),1986 年 6 月於台20線往山豹入口購地、11 月興建;洛本民國77年(1988)剃度,80年(1991)獲夏瑪巴仁波切認證,於印度錫金隆德寺舉行坐床大典;寺主過去世為第15世如來大寶法王(噶瑪巴)上首弟子,曾任傳承總寺西藏祖普寺(楚布寺)要職;設蔣揚慈善基金會推動社會福利;MOI 登記主神釋迦牟尼佛(源流邊 id 116,噶瑪噶舉法脈)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
+  },
+  {
+    id: 163,
+    nameZh: "臺灣薩迦寺",
+    nameEn: "Taiwan Sakya Temple",
+    mainDeity: "三寶佛",
+    addressZh: "南投縣中寮鄉永芳村龍南路277之20號",
+    addressEn: "No. 277-20, Longnan Rd., Yongfang Village, Zhongliao Township, Nantou County",
+    phone: "+886-49-260-2491",
+    website: "https://www.sakya.org.tw",
+    lat: 23.922331,
+    lng: 120.752602,
+    region: "Central",
+    foundedYear: 2010,
+    history: "又名國際八思巴顯密佛學院,全台唯一薩迦派寺院;官網載堪千阿貝仁波切囑託授權並命名:「建寺的目的在弘揚教法,命名為台灣薩迦寺對薩迦光榮傳承意義深遠,度七眾及一切有情」;2010 年 6 月創建,住持確吉蔣稱金剛上師(龍德嚴淨仁波切);顯密兼修之教修道場,宗旨傳四大教派珍貴教法;薩迦派源於 1073 年昆·袞卻杰布建西藏薩迦寺,八思巴(1268 建南寺)發揚;MOI 登記主神三寶佛(源流邊 id 117,薩迦派法脈)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
