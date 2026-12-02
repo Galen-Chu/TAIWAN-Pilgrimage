@@ -2618,5 +2618,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 147,
+    nameZh: "樹林鎮南宮",
+    nameEn: "Shulin Zhennan Temple",
+    mainDeity: "五年千歲",
+    addressZh: "新北市樹林區千歲街2號",
+    addressEn: "No. 2, Qiansui St., Shulin Dist., New Taipei City",
+    phone: "+886-2-2681-2360",
+    website: "https://www.jhennan.org.tw",
+    lat: 24.99527,
+    lng: 121.424896,
+    region: "North",
+    foundedYear: 1958,
+    history: "信眾暱稱千歲廟,千歲街因廟得名;官網沿革:民國34年(1945)先賢許丕典中醫師冤獄中夢「鎮安宮五年千歲」聖像,出獄後「巡遍全臺,覓得馬鳴山鎮安宮五年千歲聖像」;民國47年(1958)二月初九邀鄉親善信36名依神示至馬鳴山進香,「叩請聖尊盧千歲回樹林鎮博愛街樹德宮供奉」;52年(1963)顯聖諭示建廟,12月26日入火安座;66年(1977)成立財團法人董監事會,103年(2014)更名財團法人新北市樹林鎮南宮;68年(1979)己未科三朝慶成建醮;主祀張徐侯耿吳何薛封趙譚盧羅十二天王五年千歲——戰後雲嘉移民北傳之代表例(源流邊 id 104)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
