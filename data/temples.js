@@ -144,7 +144,7 @@ const temples = [
     lng: 121.5849,
     region: "North",
     foundedYear: null,
-    history: "台北市區媽祖廟,交通便利",
+    history: "台北市信義區媽祖廟,俗稱虎山媽祖;乾隆年間創建;2002年遷建現址福德街;主祀天上聖母,配祀福德正神;象山與四獸山登山口旁",
     lodging: {
       nameZh: "奉天宮香客大樓",
       noteZh: null
@@ -297,25 +297,6 @@ const temples = [
     landingNote: "前身為明寧靖王府家廟關帝廳;鎮殿『開基二關帝』相傳為寧靖王自湖北荊州關羽祠奉請渡台(另有源於福建東山關帝廟之說)"
   },
   {
-    id: 17,
-    nameZh: "指南宮",
-    mainDeity: "呂洞賓",
-    addressZh: "台北市文山區萬壽路115號",
-    phone: "+886-2-2939-9922",
-    website: "http://www.zhinan.org.tw",
-    lat: 24.97986,
-    lng: 121.586601,
-    region: "North",
-    foundedYear: 1891,
-    history: "木柵指南宮,呂洞賓祖廟",
-    lodging: {
-      nameZh: "指南宮香客大樓",
-      noteZh: null
-    },
-    landingType: null,
-    landingNote: null
-  },
-  {
     id: 18,
     nameZh: "佛光山",
     mainDeity: "佛教",
@@ -364,7 +345,7 @@ const temples = [
     lng: 120.944199,
     region: "Central",
     foundedYear: null,
-    history: "世界最大佛教寺廟之一",
+    history: "世界最大佛教寺廟之一;惟覺老和尚(1928-2016)1994年於南投埔里創建中台禪寺;2001年落成,建築高度達136公尺,融合禪宗傳統與現代建築;「中台三佛」(法身佛/報身佛/應身佛)為主尊;附設普台高中/小學、中台佛學研究所",
     lodging: {
       nameZh: "中台禪寺香客大樓",
       noteZh: null
@@ -403,7 +384,7 @@ const temples = [
     lng: 120.722702,
     region: "Central",
     foundedYear: null,
-    history: "借金發財聞名的土地公廟",
+    history: "竹山紫南宮,南投縣竹山鎮社寮里土地公廟;清康熙年間創建(一說乾隆10年1745);以「發財金」(借金)聞名全台,每年借金人數逾百萬;七星級公廁為地標;與附近廟宇形成社寮紫南宮文化園區",
     lodging: {
       nameZh: "紫南宮香客大樓",
       noteZh: null
@@ -439,7 +420,7 @@ const temples = [
     lng: 121.1028,
     region: "East",
     foundedYear: null,
-    history: "台東地區媽祖信仰中心",
+    history: "台東地區媽祖信仰中心,知本溫泉區附近;清領時期知本部落馬蘭社與漢人互動頻繁;創建年代不詳,主祀天上聖母;台東縣內重要媽祖廟之一",
     lodging: {
       nameZh: "知本天后宮香客大樓",
       noteZh: null
@@ -1544,8 +1525,8 @@ const temples = [
   },
   {
     id: 87,
-    nameZh: "台北指南宮",
-    nameEn: "Taipei Zhinan Temple",
+    nameZh: "指南宮",
+    nameEn: "Zhinan Temple",
     mainDeity: "呂洞賓",
     addressZh: "台北市文山區萬壽路115號",
     addressEn: "No. 115, Wanshou Rd., Wenshan Dist., Taipei City",
