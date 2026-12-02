@@ -2400,5 +2400,24 @@ const temples = [
     lodging: null,
     landingType: "分香子廟",
     landingNote: "指南宮分香(1901 汐止北港居民恭請)"
+  },
+  {
+    id: 135,
+    nameZh: "高雄文武聖殿",
+    nameEn: "Kaohsiung Wenwu Temple",
+    mainDeity: "關聖帝君",
+    addressZh: "高雄市鹽埕區富野路170號",
+    addressEn: "No. 170, Fuye Rd., Yancheng Dist., Kaohsiung City",
+    phone: null,
+    website: "https://www.kwwt.org.tw",
+    lat: 22.629487,
+    lng: 120.281532,
+    region: "South",
+    foundedYear: 1921,
+    history: "俗稱鹽埕埔聖帝廟,著名「澎湖廟」;維基逐字:「大正10年(1921年),農曆6月24日,信眾奉請澎湖紅木埕武聖廟文衡聖帝神像來台灣島輪祀」;1927 年(昭和2年)信眾購屋三棟改建為殿稱武聖殿;「澎湖廟」之稱源於香火自澎湖恭請來台,南管社振雲堂為澎湖旅高同鄉中心;聖諭宣講登錄民俗文化資產;主祀文衡聖帝(關公)配祀至聖先師(孔子)",
+    originGroup: "漳州",
+    lodging: null,
+    landingType: "分香子廟",
+    landingNote: "澎湖紅木埕武聖廟分香(1921 澎湖移民恭請)"
   }
 ];
