@@ -2924,5 +2924,41 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 164,
+    nameZh: "乾華十八王公廟",
+    nameEn: "Qianhua Shiba Wangong Temple",
+    mainDeity: "十八王公",
+    addressZh: "新北市石門區茂林里坪林52號",
+    addressEn: "No. 52, Pinglin, Maolin Village, Shimen Dist., New Taipei City",
+    phone: "+886-2-2638-2453",
+    website: null,
+    lat: 25.27026,
+    lng: 121.594498,
+    region: "North",
+    foundedYear: null,
+    history: "北海岸著名陰廟;維基(乾華十八王公廟條)逐字:「傳說清同治年間,一艘乘坐十七人和一隻狗的船發生海難,乘客全數罹難而狗存活」,石門海岸居民埋葬時「狗也跳入墓穴中合葬」,合稱十八王公;1960 年代居民於台二線旁建拜亭;核一廠工程改採路面墊高、主體墳墓轉入地下,1975 年重建落成;1980 年代台二線拓寬,廟方遷山腰建新廟(今茂林里現址,登記乾華十八王公廟),舊廟 2014 年重建、2017 年神像回鑾安座;黑龍犬銅像(2015 年報載約十層樓高申請金氏紀錄);香火民俗:王公們海中遇難畏寒,信眾以油飯/麻油雞供奉去寒——石門肉粽風氣由此廟傳開,極盛期約 50 多間肉粽店;香客常備香菸供奉,夜間香火尤盛;泛厲祀代表(D17:僅收節點不畫源流邊)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
+  },
+  {
+    id: 165,
+    nameZh: "金湖萬善爺廟",
+    nameEn: "Jinhu Wanshan Ye Temple",
+    mainDeity: "萬善爺",
+    addressZh: "雲林縣口湖鄉港東村民主路5號",
+    addressEn: "No. 5, Minzhu Rd., Gangdong Village, Kouhu Township, Yunlin County",
+    phone: "+886-5-797-1320",
+    website: null,
+    lat: 23.575251,
+    lng: 120.151436,
+    region: "Central",
+    foundedYear: null,
+    history: "1845 年(道光25)農曆六月初七、初八口湖四湖沿海颶風大雨海水倒灌,數千先民罹難——台灣史上最慘重天災水患之一;維基(口湖下寮萬善同歸塚條)逐字:罹難浮屍漂流至下寮及五塊厝,「待官兵收拾後,在今祠堂後挖掘一大坑集體埋葬」,1852 年(咸豐2)重修大墳、豎「萬善同歸」石碑建廟奉祀,1914 年(大正3)移葬建新廟;本廟建於清咸豐年間,位港東村金湖國小附近,與蚶仔寮舊金湖港萬善祠、下寮仔萬善爺廟共同舉行「牽水𰹬(狀)」祭儀——每年農曆六月初七初八挑飯擔/放水燈/排車藏(廟前排出一千多具綿延水車藏)/誦經禮懺/起水車藏/牽水車藏,2008 年登錄國家重要民俗(國家文化資產網),公視稱「全亞洲唯一的天災水難祭儀」,流傳逾 180 年;墓塚數量人人數不相同之鄉野軼聞;災難厲祀代表(D17:僅收節點不畫源流邊)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
