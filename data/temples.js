@@ -2510,5 +2510,23 @@ const temples = [
     lodging: null,
     landingType: "歷史登陸點",
     landingNote: "1661 鄭成功隨船恭請湄洲媽祖渡台(開台天上聖母)"
+  },
+  {
+    id: 141,
+    nameZh: "開基永華宮",
+    nameEn: "Kaiji Yonghua Temple",
+    mainDeity: "廣澤尊王",
+    addressZh: "台南市中西區府前路一段196巷20號",
+    addressEn: "No. 20, Ln. 196, Sec. 1, Fuqian Rd., West Central Dist., Tainan City",
+    phone: null,
+    website: null,
+    lat: 22.989809,
+    lng: 120.205309,
+    region: "South",
+    foundedYear: 1662,
+    history: "全稱六合境柱仔行全臺開基永華宮,台南孔廟對面府前路巷內;明鄭永曆16年(1662)東寧總制陳永華奉祀自泉州迎來之廣澤尊王(維基「據說」/旅遊網「據傳」語氣並存);原稱鳳山寺(與西羅殿同,皆沿用泉州南安詩山鳳山寺祖廟之名),乾隆15年(1750)重修改稱永華宮以紀念陳永華;供奉全台現存最早且唯一軟身廣澤尊王金身「鎮殿老太王」;樓上奉祀陳永華參軍神尊(真人成神)並設陳永華紀念館;廣澤尊王在台開基祖廟(較西羅殿 1718 早 56 年)",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "1662 陳永華自泉州恭迎廣澤尊王金身渡台(全台開基祖廟)"
   }
 ];
