@@ -2600,5 +2600,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 146,
+    nameZh: "八里大眾廟",
+    nameEn: "Bali Dazhong Temple",
+    mainDeity: "文武大眾爺",
+    addressZh: "新北市八里區龍米路二段200巷5號",
+    addressEn: "No. 5, Ln. 200, Sec. 2, Longmi Rd., Bali Dist., New Taipei City",
+    phone: "+886-2-2610-8500",
+    website: null,
+    lat: 25.158951,
+    lng: 121.4338,
+    region: "North",
+    foundedYear: 1796,
+    history: "與八里天后宮、西龍巖並稱八里三大古廟;建於嘉慶元年(1796),歷經道光17年(1837)/光緒12年(1886)/明治39年(1906)/民國54年(1965)整修擴建;民國94年(2005)登錄歷史建築;主祀文武大眾老爺,配祀謝范將軍/地藏王菩薩/中壇元帥/福德正神,右次間奉「功德堂上開基歷代先賢本境無主男女孤魂等之神位」;旁有道光7年(1827)義塚(萬善同歸坆墓);八里坌街貨物集散中心之象徵;每年農曆5月1日大眾爺聖誕,頂中下三庄頭輪辦放水燈與中元普渡;蘆洲文武大眾爺廟 1934 年迎香火之源(源流邊 id 103)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
