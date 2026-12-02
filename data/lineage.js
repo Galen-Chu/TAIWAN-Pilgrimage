@@ -1252,7 +1252,7 @@ const lineages = [
     status: "待查",
     note: "沿革載清朝康熙年間先民陳春渡海來台攜帶慚愧祖師神像(廣東客家源流,與泉漳移民不同脈絡);潘了拳為唐代高僧,福建汀州人得道於廣東陰那山靈光寺;渡台確切年份無載(year 留空);「陰那山」又作陰林山/蔭林山(口傳變音)",
     source: "溪頭龍山廟沿革(引 Facebook 粉專記載);內政部全國宗教資訊網(慚愧祖師);南投縣慚愧祖師信仰的形成(學術文獻)",
-    evidenceUrl: "https://religion.moi.gov.tw/Knowledge/Content?ci=2&cid=239"
+    evidenceUrl: "https://religion.moi.gov.tw/Knowledge/Content?ci=2&cid=269"
   },
   {
     id: 91,
