@@ -2492,5 +2492,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 140,
+    nameZh: "安平開台天后宮",
+    nameEn: "Anping Kaitai Tianhou Temple",
+    mainDeity: "媽祖",
+    addressZh: "台南市安平區國勝路33號",
+    addressEn: "No. 33, Guosheng Rd., Anping Dist., Tainan City",
+    phone: "+886-6-223-8695",
+    website: "https://anping-matsu.org.tw",
+    lat: 23.000617,
+    lng: 120.160689,
+    region: "South",
+    foundedYear: 1668,
+    history: "又稱開台天后宮,安平四大公廟之一;相傳1661年隨鄭成功率舟師護佑復台自湄洲迎奉媽祖神像(軟身),明永曆22年(1668)建廟稱天妃宮——開台天上聖母之稱源於鄭成功開台;供奉大/二/三媽三尊軟身神像;正殿供奉全台第一尊鄭成功神像;台灣本島最早媽祖廟之稱;1994 年重修完工",
+    lodging: null,
+    landingType: "歷史登陸點",
+    landingNote: "1661 鄭成功隨船恭請湄洲媽祖渡台(開台天上聖母)"
   }
 ];
