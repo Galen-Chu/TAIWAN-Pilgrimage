@@ -2726,5 +2726,41 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 153,
+    nameZh: "中華佛教文化館",
+    nameEn: "Zhonghua Buddhist Culture Center",
+    mainDeity: "釋迦牟尼佛",
+    addressZh: "台北市北投區光明路276號",
+    addressEn: "No. 276, Guangming Rd., Beitou Dist., Taipei City",
+    phone: "+886-2-2892-6111",
+    website: null,
+    lat: 25.13649,
+    lng: 121.5103,
+    region: "North",
+    foundedYear: 1955,
+    history: "東初老人(1908-1977,江蘇泰縣人,太虛大師門徒,1935 受智光和尚付法承曹洞宗、兼承臨濟宗)1955 年興建,維基逐字:「作為推展佛教文化、展現佛教藝術與博大之美、教育等弘法利生之基地」;東初亦主編佛教刊物、推動佛教文化事業;1975 年於北投另建農禪寺為下院;1977 年東初圓寂,維基:「其身後由弟子聖嚴承繼道場並以此發展為法鼓山」——法鼓山系之源頭機構(源流邊 id 108/109)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
+  },
+  {
+    id: 154,
+    nameZh: "農禪寺",
+    nameEn: "Nung Chan Monastery",
+    mainDeity: "西方三聖",
+    addressZh: "台北市北投區大度路112號",
+    addressEn: "No. 112, Dadu Rd., Beitou Dist., Taipei City",
+    phone: "+886-2-2893-3161",
+    website: "https://www.ddm.org.tw",
+    lat: 25.12269,
+    lng: 121.495796,
+    region: "North",
+    foundedYear: 1975,
+    history: "維基(法鼓山條)逐字:「農禪寺為法鼓山的重要發源地,是由中華佛教文化館的開山長者東初老人於北投購地一甲所初建,做為文化館的下院」;1971 年東初率弟子開始建造、1975 年落成啟用,效法唐代百丈禪師禪林制度(自食其力、禪修務農)而命名;早期二層農舍二樓設文殊殿(供奉文殊菩薩;MOI 登記主神西方三聖,歧異並存);1977 年東初圓寂後聖嚴法師接掌(「常住眾僅有四人」);1989 年因信眾日增購金山土地闢建法鼓山;2004 年台北市登錄開山農舍與慈悲門為歷史建築;2010 年動土/2012 年水月道場落成啟用,今為法鼓山活動核心之一(地址 MOI 登記大度路112號/維基載大業路65巷89號,同址園區兩門牌並陳)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
