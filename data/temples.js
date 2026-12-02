@@ -2564,5 +2564,41 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 144,
+    nameZh: "鹿谷鳳凰山寺",
+    nameEn: "Lugu Fenghuangshan Temple",
+    mainDeity: "慚愧祖師",
+    addressZh: "南投縣鹿谷鄉鳳凰村廟口巷10號",
+    addressEn: "No. 10, Miaokou Ln., Fenghuang Village, Lugu Township, Nantou County",
+    phone: "+886-49-275-4809",
+    website: null,
+    lat: 23.733891,
+    lng: 120.7845,
+    region: "Central",
+    foundedYear: null,
+    history: "鹿谷十廟之一(鳳凰村頂城),建廟逾300年;慚愧祖師香火隨墾民傳入鹿谷之信仰重鎮,每年祖師聖誕十廟聯合遶境(慚愧祖師公文化季);清光緒元年(1875)吳光忠敬獻「佑我開山」匾——其兄吳光亮開闢八通關古道(中路)遇險,祈祖師化險為夷酬恩;鄰近「萬年亨衢」石碣為吳光亮所題;社頭龍鳳山寺黑令旗分香之源(源流邊 id 102);MOI 登記主神慚愧祖師",
+    lodging: null,
+    landingType: null,
+    landingNote: null
+  },
+  {
+    id: 145,
+    nameZh: "社頭龍鳳山寺",
+    nameEn: "Shetou Longfengshan Temple",
+    mainDeity: "慚愧祖師",
+    addressZh: "彰化縣社頭鄉平和村山腳路三段228號",
+    addressEn: "No. 228, Sec. 3, Sanjiao Rd., Pinghe Village, Shetou Township, Changhua County",
+    phone: "+886-4-873-3776",
+    website: null,
+    lat: 23.918121,
+    lng: 120.606461,
+    region: "Central",
+    foundedYear: 1947,
+    history: "又稱祖師公廟,彰化少見的慚愧祖師廟;沿革逐字(內政部登記資料):信士蘇水金「原籍南投鹿谷人,家中奉祀祖師黑令旗」,於民國35年(1946)供奉祖師黑令旗、36年(1947)6月10日開光入火安座——黑令旗分香自鹿谷鳳凰山寺系(廟方沿革誌載分靈建廟);移民分香模式(鹿谷→彰化);民國59年(1970)動工建廟,61/65/79年完成一至三樓;MOI 登記主神名「祖師公」依註冊表比對歸清水祖師系,惟沿革誌與登記沿革均載慚愧祖師,D9 歧異註記",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
