@@ -2419,5 +2419,23 @@ const temples = [
     lodging: null,
     landingType: "分香子廟",
     landingNote: "澎湖紅木埕武聖廟分香(1921 澎湖移民恭請)"
+  },
+  {
+    id: 136,
+    nameZh: "東港東隆宮",
+    nameEn: "Donggang Donglong Temple",
+    mainDeity: "溫府千歲",
+    addressZh: "屏東縣東港鎮東隆街21之1號",
+    addressEn: "No. 21-1, Donglong St., Donggang Township, Pingtung County",
+    phone: null,
+    website: "https://www.66.org.tw",
+    lat: 22.463028,
+    lng: 120.448806,
+    region: "South",
+    foundedYear: 1706,
+    history: "台灣王爺信仰重鎮,東港信仰中心;維基逐字:「清治康熙四十五年(西元1706年),東港海岸上發現大批寫有東港溫記字樣的木材漂來,神靈顯示溫府千歲欲在此地建廟,於是鄉民為之立廟,取名東隆宮,意為東港興隆」;光緒20年(1894)海嘯大水災廟身坍毀,士紳林合率村民衝入搶救神像後於浮水蓮花地穴重建;東港迎王平安祭典三年一科(八天七夜,七角頭轎班),2008 登錄民俗文化資產、2011 列國家無形文化資產;溫王爺姓溫名鴻,字德修,唐朝進士,奉旨巡行天下時遇難成神",
+    lodging: null,
+    landingType: "開基廟",
+    landingNote: "溫府千歲信仰開基(1706 漂流神木顯靈立廟)"
   }
 ];
