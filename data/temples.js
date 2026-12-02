@@ -2636,5 +2636,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 148,
+    nameZh: "番仔園新龍宮",
+    nameEn: "Fanzaiyuan Xinlong Temple",
+    mainDeity: "朱府千歲",
+    addressZh: "台中市烏日區溪南路一段238巷292號",
+    addressEn: "No. 292, Ln. 238, Sec. 1, Xinan Rd., Wuri Dist., Taichung City",
+    phone: "+886-4-2335-9602",
+    website: null,
+    lat: 24.085079,
+    lng: 120.637703,
+    region: "Central",
+    foundedYear: 1870,
+    history: "烏日番仔園(今東園里)信仰中心,當地人稱番仔園王爺公;主祀朱李池三府王爺,配祀天上聖母/福德正神,偏殿太歲殿斗姥元君;建廟同治9年(1870,地方仕紳賴阿榮倡議勸募,相傳),迄今逾150年;源流兩說並存——中研院民族所民國48年(1959)宗教調查紀錄載三府王爺為龍井水裡港福順宮(紀錄作福興宮)分靈;沿革神蹟石碑載三百多年前林氏家族自大陸奉請定居番仔園(源流邊 id 105,存爭議);李府王爺開基金身頭木刻身紙糊(廟方口述);MOI 登記主神欄未記載",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
