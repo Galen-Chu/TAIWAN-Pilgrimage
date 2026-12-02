@@ -2437,5 +2437,24 @@ const temples = [
     lodging: null,
     landingType: "開基廟",
     landingNote: "溫府千歲信仰開基(1706 漂流神木顯靈立廟)"
+  },
+  {
+    id: 137,
+    nameZh: "基隆慶安宮",
+    nameEn: "Keelung Qing'an Temple",
+    mainDeity: "媽祖",
+    addressZh: "基隆市仁愛區忠二路1號",
+    addressEn: "No. 1, Zhong 2nd Rd., Ren'ai Dist., Keelung City",
+    phone: "+886-2-2424-7708",
+    website: null,
+    lat: 25.129603,
+    lng: 121.740622,
+    region: "North",
+    foundedYear: 1780,
+    history: "俗稱基隆媽祖宮,基隆三大廟之一,基隆八景慶安朝聖;乾隆45年(1780)漳州移民於基隆港西岸牛稠港虎仔山畔建小媽祖廟;嘉慶20年(1815)因移民日多遷建至今址忠二路;所供奉媽祖神像分為湄洲媽/泉州媽/漳州媽三尊,象徵昔日漳泉械鬥後的和解與信仰融合;與奠濟宮(開漳聖王)、基隆城隍廟並列基隆三大廟",
+    originGroup: "漳州",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
