@@ -2528,5 +2528,23 @@ const temples = [
     lodging: null,
     landingType: "開基廟",
     landingNote: "1662 陳永華自泉州恭迎廣澤尊王金身渡台(全台開基祖廟)"
+  },
+  {
+    id: 142,
+    nameZh: "臺南西來庵",
+    nameEn: "Tainan Xilai Temple",
+    mainDeity: "五福大帝",
+    addressZh: "台南市北區大興街178號",
+    addressEn: "No. 178, Daxing St., North Dist., Tainan City",
+    phone: null,
+    website: null,
+    lat: 23.010632,
+    lng: 120.188964,
+    region: "South",
+    foundedYear: null,
+    history: "噍吧哖事件(西來庵事件)發地——大正4年(1915)余清芳等在此扶乩自稱神諭,鼓動信眾兩千人起事抗日,維基稱「日治時期諸多起事之中規模最大、犧牲人數最多的一次」「臺灣漢人第一次以宗教力量舉兵,最後一次以武力抗日」;明治44年(1911)蘇有志、蔣襟三、鄭利記等發起籌建,資訊框另載道光年間(兩說並存,foundedYear 留空);主祀五福大帝(顯靈公張元伯/應靈公鍾士秀/宣靈公劉元達/揚靈公史文業/振靈公趙公明),以劉部宣靈公為主宰(常稱亭仔腳王爺);原廟 1916 年遭日方「捐贈」臺南公館、1934 年拆除改建四層樓建物;戰後陳清吉等於正興街50號重建,1993 拓寬拆除,1998 楊耀成捐地重建、2001 年落成現址;存事件參與者陳清吉神像(陳督司)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
