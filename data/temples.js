@@ -124,7 +124,8 @@ const temples = [
     lng: 120.460701,
     region: "South",
     foundedYear: null,
-    history: "西螺大橋旁的媽祖廟",
+    history: "西螺媽祖廟(太平媽),雲林縣定古蹟;官網載康熙56年(1717)福建湧泉寺臨濟宗僧明海禪師攜湄洲聖母廟「船仔媽」神像來到螺陽(西螺),初期茅草屋供奉;雍正元年(1723)舖商民人倡議正式建廟,為螺陽首廟;太平媽因護國佑民平息械鬥得名,為國寶級軟身神尊;西螺大橋旁,每年三月媽祖聖誕遶境為地方盛事",
+    originGroup: "泉州",
     lodging: {
       nameZh: "福興宮香客大樓",
       noteZh: null
@@ -421,7 +422,8 @@ const temples = [
     lng: 121.49756,
     region: "North",
     foundedYear: null,
-    history: "北部最大土地公廟",
+    history: "北部最大土地公廟(福德正神),北台灣求財最旺廟宇之一;清乾隆20年(1736)漳州移民呂德進自原鄉背負香火來台拓墾南勢角所建;廟中廟格局——乾隆年間石造小廟保留於正殿神龕後方;主祀福德正神,配祀關聖帝君;烘爐地(南勢角山)海拔302公尺,佔地約六公頃;大型土地公神像與賞夜景為知名特色;座標經 2026-08-21 OSM 校正(登記點偏移約800m)",
+    originGroup: "漳州",
     lodging: null,
     landingType: null,
     landingNote: null
