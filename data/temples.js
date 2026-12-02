@@ -2456,5 +2456,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 138,
+    nameZh: "新竹長和宮",
+    nameEn: "Hsinchu Changhe Temple",
+    mainDeity: "媽祖",
+    addressZh: "新竹市北區北門街135號",
+    addressEn: "No. 135, Beimen St., North Dist., Hsinchu City",
+    phone: null,
+    website: null,
+    lat: 24.808582,
+    lng: 120.964876,
+    region: "North",
+    foundedYear: 1742,
+    history: "俗稱外媽祖廟,市定古蹟;維基逐字:「乾隆七年(1742年),淡水同知莊年、淡水廳守備陳士挺等倡建媽祖廟,由王世傑家族捐地」「廟名取長和,以期船頭行長久合作、和平共處」;乾隆13年(1748)城內建內天后宮後稱外媽祖;北門大街為清領竹塹城商業貿易街,長和宮同時為信仰與郊商聚集中心;與竹蓮寺、都城隍廟並稱新竹三大廟",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
