@@ -2382,5 +2382,23 @@ const temples = [
     lodging: null,
     landingType: "分香子廟",
     landingNote: "笨港天后宮分香(1738 楊謙攜香火)"
+  },
+  {
+    id: 134,
+    nameZh: "汐止拱北殿",
+    nameEn: "Xizhi Gongbei Temple",
+    mainDeity: "呂洞賓",
+    addressZh: "新北市汐止區汐萬路三段88號",
+    addressEn: "No. 88, Sec. 3, Siwan Rd., Xizhi Dist., New Taipei City",
+    phone: null,
+    website: "https://www.gbt.tw",
+    lat: 25.094489,
+    lng: 121.642162,
+    region: "North",
+    foundedYear: 1901,
+    history: "俗稱汐止仙公廟;維基逐字:「明治卅四年(1901年),水返腳(今汐止)北港地區徐介卿、廖新田、蘇四川等居民,由木柵仙公廟(指南宮)分香孚佑帝君神像,建造北港鸞堂」;明治39年(1906)神降鸞指示於三秀山建殿,「相對於指南宮,故稱拱北殿」;1960年拆除重建,1966年完工;北台灣呂祖信仰中心之一,與指南宮合辦北區呂祖巡禮;知名賞楓勝地",
+    lodging: null,
+    landingType: "分香子廟",
+    landingNote: "指南宮分香(1901 汐止北港居民恭請)"
   }
 ];
