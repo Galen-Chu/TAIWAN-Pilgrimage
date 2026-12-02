@@ -2762,5 +2762,23 @@ const temples = [
     lodging: null,
     landingType: null,
     landingNote: null
+  },
+  {
+    id: 155,
+    nameZh: "彌勒內院",
+    nameEn: "Maitreya Inner Court",
+    mainDeity: "釋迦牟尼佛",
+    addressZh: "新北市汐止區秀峰里秀峰路245號",
+    addressEn: "No. 245, Xiufeng Rd., Xizhi Dist., New Taipei City",
+    phone: "+886-2-2641-3405",
+    website: null,
+    lat: 25.063009,
+    lng: 121.660202,
+    region: "North",
+    foundedYear: 1950,
+    history: "慈航法師(1893-1954,福建建寧人,俗名艾繼榮)17 歲於泰寧峨眉峰自忠上人門下剃度;1929 年入南京毘盧寺太虛大師創辦之「僧伽訓練班」,1930 隨太虛至香港弘法,「一心追隨太虛大師」;1948 年應中壢圓光寺方丈妙果老和尚邀請來台主持台灣佛學院,先後於圓光寺/基隆月眉山靈泉寺(靈泉佛學院)/獅頭山/新竹靈隱寺辦學;1950 年底受汐止靜修禪院達心、玄光比丘尼邀請至靜修禪寺講學並籌辦彌勒內院,「成為當時最有規模的佛教學院」;1952-54 年於法華關房第三次閉關,1954 年圓寂於關房,1959 年開缸肉身不腐——台灣第一位肉身菩薩;秀峰山下一園三宇(靜修禪院/彌勒內院/慈航紀念堂),玄光法師 1963 年建慈航紀念堂(秀峰路247號)供奉肉身舍利,2000 年漢寶德設計閩南式新堂,金身供奉後殿塔院;MOI 登記主神釋迦牟尼佛,內院以彌勒立名歧異並存(法脈邊 id 110 歸彌勒佛系)",
+    lodging: null,
+    landingType: null,
+    landingNote: null
   }
 ];
